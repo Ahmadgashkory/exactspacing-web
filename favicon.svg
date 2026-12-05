@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#1B4D45"/>
+  <g stroke="#2B675D" stroke-width="2" opacity="0.65">
+    <line x1="32" y1="12" x2="32" y2="116"/>
+    <line x1="64" y1="12" x2="64" y2="116"/>
+    <line x1="96" y1="12" x2="96" y2="116"/>
+    <line x1="12" y1="32" x2="116" y2="32"/>
+    <line x1="12" y1="64" x2="116" y2="64"/>
+    <line x1="12" y1="96" x2="116" y2="96"/>
+  </g>
+  <!-- Carpenter square / drafting L-rule in Terracotta & Brass -->
+  <path d="M28 24 H50 V78 H104 V100 H28 Z" fill="#FCFBF8"/>
+  <path d="M28 24 H50 V34 H28 Z" fill="#C84B31"/>
+  <rect x="64" y="34" width="38" height="30" rx="6" fill="#C84B31"/>
+  <path d="M72 49 H94 M72 43 V55 M94 43 V55" stroke="#FCFBF8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Ruler ticks -->
+  <g stroke="#1B4D45" stroke-width="3" stroke-linecap="round">
+    <line x1="32" y1="46" x2="40" y2="46"/>
+    <line x1="32" y1="60" x2="43" y2="60"/>
+    <line x1="32" y1="74" x2="40" y2="74"/>
+    <line x1="58" y1="96" x2="58" y2="87"/>
+    <line x1="74" y1="96" x2="74" y2="84"/>
+    <line x1="90" y1="96" x2="90" y2="87"/>
+  </g>
+</svg>

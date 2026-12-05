@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Board &amp; Batten Spacing Calculator — Visual Blueprint</title>
+  <meta name="description" content="Calculate exact board and batten spacing to 1/16 inch. Detect outlet conflicts, trim windows on a live SVG blueprint, and print your 8-ft cut list.">
+  <link rel="canonical" href="https://exactspacing.com/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExactSpacing">
+  <meta property="og:title" content="Board &amp; Batten Spacing Calculator — Visual Blueprint">
+  <meta property="og:description" content="Calculate exact board and batten spacing to 1/16 inch. Detect outlet conflicts, trim windows on a live SVG blueprint, and print your 8-ft cut list.">
+  <meta property="og:url" content="https://exactspacing.com/">
+  <meta property="og:image" content="https://exactspacing.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Board &amp; Batten Spacing Calculator — Visual Blueprint">
+  <meta name="twitter:description" content="Calculate exact board and batten spacing to 1/16 inch. Detect outlet conflicts, trim windows on a live SVG blueprint, and print your 8-ft cut list.">
+  <meta name="twitter:image" content="https://exactspacing.com/og-image.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1B4D45">
+  <meta name="google-adsense-account" content="ca-pub-2782656636740515">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/craftsman.css">
+  <!-- Microsoft Clarity: Paste your Clarity project script here on Day 1 launch -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ExactSpacing", "url": "https://exactspacing.com/", "description": "Free visual home, wall, and yard layout blueprint calculators with exact 1/16-inch US fractions and metric support."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/", "logo": "https://exactspacing.com/favicon-512x512.png"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Board & Batten Spacing Calculator & Visual Wall Blueprint", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Calculate exact board and batten spacing to 1/16 inch. Detect outlet conflicts, trim windows on a live SVG blueprint, and print your 8-ft cut list.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exactspacing.com/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the ideal spacing for board and batten on an interior wall?", "acceptedAnswer": {"@type": "Answer", "text": "Most interior designers space vertical battens between 12 and 16 inches clear reveal (roughly 14.5 to 19.5 inches on center) for 8-foot and 9-foot ceilings. Smaller rooms like powder baths look sharpest at 10 to 12 inches, while 10-foot great rooms can comfortably stretch to 18 to 20 inches."}}, {"@type": "Question", "name": "What should I do if a batten lands directly on an electrical outlet?", "acceptedAnswer": {"@type": "Answer", "text": "First test adding or subtracting one vertical batten in the calculator above—changing the bay count by one shifts every interior batten by 1.5 to 4 inches and solves 90% of outlet conflicts cleanly. If a batten still clips an outlet cover, notch the back edge of the batten around the receptacle or use a shallow box extender so the faceplate sits flush."}}, {"@type": "Question", "name": "Should board and batten go all the way to the ceiling or stop at two-thirds height?", "acceptedAnswer": {"@type": "Answer", "text": "Full-height board and batten makes 8-foot ceilings feel taller and works best behind beds or dining tables. Two-thirds height (typically 60 to 66 inches on an 8-foot wall, capped with a 1×2 ledge) is ideal for entryways and mudrooms because you can mount coat hooks along the top rail."}}, {"@type": "Question", "name": "Should I use MDF or pine boards for board and batten?", "acceptedAnswer": {"@type": "Answer", "text": "Primed MDF is completely knot-free, laser-straight, and cheaper for dry bedrooms and living rooms. Choose solid pine, poplar, or PVC trim boards in bathrooms, laundry rooms, and mudrooms where humidity or wet coats could swell MDF edges."}}, {"@type": "Question", "name": "Do I have to nail every vertical batten into a wall stud?", "acceptedAnswer": {"@type": "Answer", "text": "No—your spacing rarely aligns with 16-inch wall studs. Apply a thin S-bead of construction adhesive along the back of each batten and shoot 2-inch 18-gauge brad nails at alternating 45-degree angles into the drywall to hold the trim tight while the adhesive cures."}}]}</script>
+</head>
+<body data-tool="board-batten">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/favicon.svg" alt="ExactSpacing Logo" width="36" height="36">
+        <span>Exact<span class="brand-accent">Spacing</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a class="nav-link active" href="/">Board &amp; Batten</a>
+        <a class="nav-link" href="/slat-wall-spacing-calculator">Wall Trim</a>
+        <a class="nav-link" href="/tile-layout-centering-calculator">Tile &amp; Rooms</a>
+        <a class="nav-link" href="/deck-joist-board-layout-calculator">Outdoor Yard</a>
+        <a class="nav-link" href="/about">Methodology</a>
+        <a class="nav-cta" href="/#studio-tools">All 11 Tools</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="unit-switch" role="group" aria-label="Measurement Units">
+          <button type="button" class="unit-btn active" data-unit="imperial">IN 1/16&quot;</button>
+          <button type="button" class="unit-btn" data-unit="metric">CM / MM</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="hero-block">
+      <div class="hero-top-row">
+        <div>
+          <span class="hero-badge">Visual Wall Blueprint · 1/16&quot; Fractions + Metric</span>
+          <h1 class="hero-title">Board &amp; Batten Spacing Calculator &amp; Visual Wall Blueprint</h1>
+          <p class="hero-sub">Calculate balanced vertical batten spacing with live outlet conflict detection, automatic window and door trimming, 1/16&quot; tape-measure marks, and a printable lumber shopping list.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="workbench" aria-label="Interactive Blueprint Calculator">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Wall &amp; Trim Dimensions</h2>
+          <span class="mono" style="font-size:0.78rem;color:var(--ink-soft);">Live Sync</span>
+        </div>
+        
+      <div class="ctrl-group">
+        <div class="ctrl-label-row"><label class="ctrl-label" for="bbWidth">Wall Width (in)</label><span class="ctrl-readout" id="bbWidthOut">144"</span></div>
+        <input type="range" id="bbWidth" min="36" max="300" step="0.5" value="144">
+      </div>
+      <div class="ctrl-group">
+        <div class="ctrl-label-row"><label class="ctrl-label" for="bbHeight">Ceiling Height (in)</label><span class="ctrl-readout" id="bbHeightOut">96"</span></div>
+        <input type="range" id="bbHeight" min="60" max="144" step="1" value="96">
+      </div>
+      <div class="ctrl-group">
+        <div class="ctrl-label-row"><label class="ctrl-label" for="bbCount">Vertical Battens</label><span class="ctrl-readout" id="bbCountOut">9 battens</span></div>
+        <input type="range" id="bbCount" min="3" max="24" step="1" value="9">
+      </div>
+      <div class="ctrl-row-2 ctrl-group">
+        <div>
+          <label class="ctrl-label" for="bbBattenW">Batten Width (in)</label>
+          <select id="bbBattenW">
+            <option value="1.5">1×2 (1.5" actual)</option>
+            <option value="2.5" selected>1×3 (2.5" actual)</option>
+            <option value="3.5">1×4 (3.5" actual)</option>
+            <option value="5.5">1×6 (5.5" actual)</option>
+          </select>
+        </div>
+        <div>
+          <label class="ctrl-label" for="bbTrimH">Trim Top Height (in)</label>
+          <input type="number" id="bbTrimH" min="36" max="144" step="1" value="96">
+        </div>
+      </div>
+      <div class="ctrl-row-2 ctrl-group">
+        <div>
+          <label class="ctrl-label" for="bbBaseH">Baseboard (in)</label>
+          <input type="number" id="bbBaseH" min="0" max="12" step="0.25" value="5.5">
+        </div>
+        <div>
+          <label class="ctrl-label" for="bbTopH">Top Rail (in)</label>
+          <input type="number" id="bbTopH" min="0" max="10" step="0.25" value="3.5">
+        </div>
+      </div>
+      <label class="check-row"><input type="checkbox" id="bbEdges" checked> Include left &amp; right corner battens</label>
+      <div class="obs-controls-hide" style="margin-top:14px;padding-top:12px;border-top:1px dashed var(--border);">
+        <div class="ctrl-label" style="margin-bottom:8px;">Wall Obstacles (Live Conflict &amp; Trim Check)</div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-outline btn-sm" id="btnAddOutlet">+ Outlet</button>
+          <button type="button" class="btn btn-outline btn-sm" id="btnAddWindow">+ Window</button>
+          <button type="button" class="btn btn-outline btn-sm" id="btnAddDoor">+ Door</button>
+        </div>
+        <div class="obs-list" id="obsList"></div>
+      </div>
+      </div>
+
+      <div class="card">
+        <div id="bbAlert" class="alert-box alert-ok" style="display:flex;"></div>
+        <div class="kpi-grid">
+          
+      <div class="kpi-card highlight"><div class="kpi-label">Clear Reveal Gap</div><div class="kpi-value" id="kpiGap">—</div><div class="kpi-note" id="kpiGap_note"></div></div>
+      <div class="kpi-card"><div class="kpi-label">On-Center Spacing</div><div class="kpi-value" id="kpiOC">—</div><div class="kpi-note" id="kpiOC_note"></div></div>
+      <div class="kpi-card"><div class="kpi-label">Batten Cut Length</div><div class="kpi-value" id="kpiLen">—</div><div class="kpi-note" id="kpiLen_note"></div></div>
+      <div class="kpi-card"><div class="kpi-label">8-ft Boards Needed</div><div class="kpi-value" id="kpiBoards">—</div><div class="kpi-note" id="kpiBoards_note"></div></div>
+        </div>
+        <div class="blueprint-stage" id="blueprintStage">
+          <svg id="blueprintSvg" class="blueprint-svg" viewBox="0 0 760 440" role="img" aria-label="Board &amp; Batten Spacing Calculator &amp; Visual Wall Blueprint visual diagram"></svg>
+        </div>
+        
+<div class="swatch-bar">
+  <div class="swatch-list" aria-label="Blueprint Finish Theme">
+    <button type="button" class="swatch-btn active" data-theme=""><span class="swatch-dot" style="background:#173F38"></span>Blueprint</button>
+    <button type="button" class="swatch-btn" data-theme="theme-navy"><span class="swatch-dot" style="background:#1E3247"></span>Navy</button>
+    <button type="button" class="swatch-btn" data-theme="theme-sage"><span class="swatch-dot" style="background:#4F6B5E"></span>Sage</button>
+    <button type="button" class="swatch-btn" data-theme="theme-clay"><span class="swatch-dot" style="background:#9F523B"></span>Clay</button>
+    <button type="button" class="swatch-btn" data-theme="theme-charcoal"><span class="swatch-dot" style="background:#343331"></span>Charcoal</button>
+  </div>
+  <div class="btn-row">
+    <button type="button" class="btn btn-outline btn-sm" id="btnDownloadSvg">Download SVG</button>
+    <button type="button" class="btn btn-primary btn-sm" id="btnPrint">Print Workshop Blueprint</button>
+  </div>
+</div>
+        <div class="marks-wrap">
+          <div class="marks-head">
+            <strong style="font-size:0.88rem;">Tape-Measure Center Marks (Hook Left Wall &amp; Pull Right)</strong>
+            <button type="button" class="btn btn-outline btn-sm" id="btnCopyMarks">Copy Layout Marks</button>
+          </div>
+          <div class="marks-grid" id="tapeMarks"></div>
+        </div>
+        <div class="cut-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Component</th><th>Quantity / Spec</th><th>Cut / Dimension</th><th>Workshop Notes</th></tr>
+            </thead>
+            <tbody id="cutListBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="aeo-box">
+      <div class="aeo-label">Quick Reference Answer</div>
+      <p>To calculate equal board and batten spacing, subtract the combined actual width of all vertical battens from the total wall width, then divide by the number of gaps (batten count minus 1 when corner battens sit flush against both adjacent walls). Most residential accent walls use 12&quot; to 18&quot; clear reveals with 1×3 (2.5&quot; actual) or 1×4 (3.5&quot; actual) primed MDF or pine boards.</p>
+    </div>
+
+    <article class="guide-section">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Verified Carpentry Formula</span><span>&middot;</span><span>1/16&quot; Imperial &amp; Metric Audited</span><span>&middot;</span><span>Updated <time datetime="2026-12-04">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
+      
+      <h2>How the Board &amp; Batten Spacing Formula Works</h2>
+      <p>The fastest way to ruin an accent wall is to nail the first batten, use a guessed spacer block across the room, and end up with a cramped 5-inch sliver in the far corner. Finish carpenters avoid that trap by solving for the exact <strong>clear reveal</strong> before making a single saw cut, then marking every vertical centerline continuously from one reference corner so tiny tape-measure errors never compound across the wall.</p>
+      <div class="formula-box">
+        Clear Reveal Gap = (Wall Width &minus; (Batten Count &times; Actual Batten Width)) &divide; Number of Gaps<br>
+        On-Center Spacing (OC) = Clear Reveal Gap + Actual Batten Width<br>
+        Batten #n Centerline = (Actual Batten Width &divide; 2) + (n &minus; 1) &times; On-Center Spacing
+      </div>
+      <p>Notice the denominator depends on whether you install corner battens. When your left and right end boards sit flush against the adjacent walls (the standard craftsman look), 9 vertical battens create <strong>8 gaps</strong> (Count &minus; 1). If you omit edge battens so the adjacent drywall corners frame the end panels instead, 9 battens create <strong>10 gaps</strong> (Count + 1). Always enter the <em>actual</em> dressed lumber width rather than the nominal store label—a standard 1×3 board actually measures 2.5 inches (63.5 mm), not 3 inches.</p>
+
+      <h2>Two Worked US Workshop Examples</h2>
+      <div class="examples-grid">
+        <div class="example-card">
+          <h3>Example 1: Standard 12-Foot Bedroom Accent Wall (144&quot; × 96&quot;)</h3>
+          <p>Suppose you are trimming a 144&quot; wide wall with 8-foot (96&quot;) ceilings using 1×3 primed pine battens (2.5&quot; actual width), a 5.5&quot; baseboard, and a 3.5&quot; top header rail. With <strong>9 vertical battens</strong> including both corner boards:</p>
+          <ul>
+            <li>Total wood width = 9 &times; 2.5&quot; = <strong>22.5&quot;</strong></li>
+            <li>Remaining open wall = 144&quot; &minus; 22.5&quot; = <strong>121.5&quot;</strong></li>
+            <li>Clear reveal gap (8 bays) = 121.5&quot; &divide; 8 = <strong>15 3/16&quot;</strong> (15.1875&quot;)</li>
+            <li>On-center pitch = 15.1875&quot; + 2.5&quot; = <strong>17 11/16&quot;</strong></li>
+            <li>Vertical cut length = 96&quot; &minus; 5.5&quot; &minus; 3.5&quot; = <strong>87&quot;</strong> per batten</li>
+          </ul>
+          <p>Because each vertical piece is 87&quot; (under 96&quot;), you can cut one vertical batten cleanly from every 8-foot board with minimal waste.</p>
+        </div>
+        <div class="example-card">
+          <h3>Example 2: Dodging an Electrical Outlet on a 110&quot; Entryway Wall</h3>
+          <p>On a 110&quot; mudroom wall using 1×4 battens (3.5&quot; actual), 7 vertical battens place batten #4 dead center at 55&quot;. If a duplex electrical receptacle sits at 53.5&quot; to 57&quot; from the left wall, batten #4 slices straight through the cover plate.</p>
+          <ul>
+            <li><strong>Fix:</strong> Increase to <strong>8 vertical battens</strong> (7 bays).</li>
+            <li>Total wood width = 8 &times; 3.5&quot; = 28&quot;; open wall = 82&quot;.</li>
+            <li>New clear reveal = 82&quot; &divide; 7 = <strong>11 11/16&quot;</strong>; on-center pitch = <strong>15 3/16&quot;</strong>.</li>
+            <li>Batten #4 moves to 47 5/16&quot; and batten #5 moves to 62 1/2&quot;, leaving the outlet framed neatly inside bay #4 with zero drywall notching.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Nominal vs. Actual Lumber Width Reference Table</h2>
+      <p>US home centers label trim boards by their rough-sawn <em>nominal</em> size before planing. Always measure a board from your actual bundle with a tape measure before locking your blueprint, because MDF, finger-jointed pine, and hardwood poplar can vary by up to 1/16&quot; between mills.</p>
+      <div class="cut-table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Store Label (Nominal)</th><th>Actual Width (Inches)</th><th>Metric Equivalent</th><th>Best Wall Application</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1×2 Lattice / Strip</strong></td><td class="mono">1 1/2&quot; (1.5&quot;)</td><td class="mono">38 mm</td><td>Narrow modern slats, tight 8&quot;–11&quot; hallway reveals</td></tr>
+            <tr><td><strong>1×3 Trim Board</strong></td><td class="mono">2 1/2&quot; (2.5&quot;)</td><td class="mono">63.5 mm</td><td>Most versatile residential board and batten (12&quot;–16&quot; bays)</td></tr>
+            <tr><td><strong>1×4 Trim Board</strong></td><td class="mono">3 1/2&quot; (3.5&quot;)</td><td class="mono">89 mm</td><td>Bold farmhouse or high-ceiling rooms (14&quot;–20&quot; bays)</td></tr>
+            <tr><td><strong>1×6 Base / Header</strong></td><td class="mono">5 1/2&quot; (5.5&quot;)</td><td class="mono">140 mm</td><td>Flat craftsman baseboard, deep top rail, or mudroom hook rail</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Common Board &amp; Batten Layout Mistakes to Avoid</h2>
+      <ul>
+        <li><strong>Using a spacer block without checking cumulative drift:</strong> Even a 1/16&quot; error in a homemade spacer block compounds across 10 bays into a 5/8&quot; tilt by the right wall. Always pull continuous centerline marks from the left wall using our tape-measure strip above, and check every third batten with a 4-foot spirit level or laser.</li>
+        <li><strong>Forgetting baseboard thickness:</strong> Standard colonial baseboards taper to 7/16&quot; at the top while 1×3 lumber is 3/4&quot; thick. If your batten overhangs the baseboard edge, swap to a flat 1×6 square baseboard, add a 1×2 horizontal plinth ledge over the old baseboard, or rip your vertical battens from 1/2&quot; MDF.</li>
+        <li><strong>Measuring wall width at only one height:</strong> Older drywall walls often bow by 1/4&quot; to 1/2&quot; between floor and ceiling. Measure at the baseboard, mid-wall, and ceiling, then run your blueprint on the narrowest measurement and scribe the corner battens tight.</li>
+        <li><strong>Cutting all vertical battens to one length beforehand:</strong> Floors and ceilings are rarely perfectly parallel. Cut and install the bottom and top rails first, then measure each vertical batten position individually so every joint meets flush without gaps to caulk.</li>
+      </ul>
+    
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+      <details class="faq-item"><summary>What is the ideal spacing for board and batten on an interior wall?</summary><p>Most interior designers space vertical battens between 12 and 16 inches clear reveal (roughly 14.5 to 19.5 inches on center) for 8-foot and 9-foot ceilings. Smaller rooms like powder baths look sharpest at 10 to 12 inches, while 10-foot great rooms can comfortably stretch to 18 to 20 inches.</p></details>
+      <details class="faq-item"><summary>What should I do if a batten lands directly on an electrical outlet?</summary><p>First test adding or subtracting one vertical batten in the calculator above—changing the bay count by one shifts every interior batten by 1.5 to 4 inches and solves 90% of outlet conflicts cleanly. If a batten still clips an outlet cover, notch the back edge of the batten around the receptacle or use a shallow box extender so the faceplate sits flush.</p></details>
+      <details class="faq-item"><summary>Should board and batten go all the way to the ceiling or stop at two-thirds height?</summary><p>Full-height board and batten makes 8-foot ceilings feel taller and works best behind beds or dining tables. Two-thirds height (typically 60 to 66 inches on an 8-foot wall, capped with a 1×2 ledge) is ideal for entryways and mudrooms because you can mount coat hooks along the top rail.</p></details>
+      <details class="faq-item"><summary>Should I use MDF or pine boards for board and batten?</summary><p>Primed MDF is completely knot-free, laser-straight, and cheaper for dry bedrooms and living rooms. Choose solid pine, poplar, or PVC trim boards in bathrooms, laundry rooms, and mudrooms where humidity or wet coats could swell MDF edges.</p></details>
+      <details class="faq-item"><summary>Do I have to nail every vertical batten into a wall stud?</summary><p>No—your spacing rarely aligns with 16-inch wall studs. Apply a thin S-bead of construction adhesive along the back of each batten and shoot 2-inch 18-gauge brad nails at alternating 45-degree angles into the drywall to hold the trim tight while the adhesive cures.</p></details>
+      </div>
+    </article>
+
+    
+  <section id="studio-tools" class="related-section">
+    <h2 style="font-family:var(--font-display);font-size:1.6rem;margin:0 0 6px;">Complete Visual Layout Blueprint Studio</h2>
+    <p style="margin:0 0 14px;color:var(--ink-muted);">Every tool generates an exact-scale SVG diagram, 1/16&quot; US fractional tape marks (plus Metric toggle), and a printable cut list directly in your browser.</p>
+    <div class="directory-grid">
+      <a class="tool-card" href="/slat-wall-spacing-calculator">
+        <div>
+          <div class="tool-card-tag">Wall Trim</div>
+          <h3>Wood Slat Wall Spacing Calculator</h3>
+          <p>Equalize vertical or horizontal acoustic wood slat gaps with exact spacer block sizing and 8-ft board counts.</p>
+        </div>
+        <span class="tool-card-cta">Launch Visual Calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="/picture-frame-molding-calculator">
+        <div>
+          <div class="tool-card-tag">Wall Trim</div>
+          <h3>Picture Frame Molding Calculator</h3>
+          <p>Design single or two-tier box molding walls with uniform margins and exact 45-degree outside miter cut lists.</p>
+        </div>
+        <span class="tool-card-cta">Launch Visual Calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="/gallery-wall-layout-generator">
+        <div>
+          <div class="tool-card-tag">Room Layout</div>
+          <h3>Gallery Wall Layout Generator</h3>
+          <p>Generate multi-frame wall templates centered at museum eye level with exact X/Y nail-mark coordinates.</p>
+        </div>
+        <span class="tool-card-cta">Launch Visual Calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="/wainscoting-panel-calculator">
+        <div>
+          <div class="tool-card-tag">Wall Trim</div>
+          <h3>Wainscoting & Chair Rail Calculator</h3>
+          <p>Apply the classic 1/3 wall height ratio and lay out symmetrical recessed stiles, rails, and cap molding.</p>
+        </div>
+        <span class="tool-card-cta">Launch Visual Calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="/shiplap-plank-layout-calculator">
+        <div>
+          <div class="tool-card-tag">Wall Trim</div>
+          <h3>Shiplap Plank Layout Calculator</h3>
+          <p>Plan horizontal or vertical shiplap walls with auto-centering to eliminate ugly narrow sliver cuts.</p>
+        </div>
+        <span class="tool-card-cta">Launch Visual Calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="/tile-layout-centering-calculator">
+        <div>
+          <div class="tool-card-tag">Tile & Floor</div>
+          <h3>Tile Layout Centering Visualizer</h3>
+          <p>Compare center-on-grout vs. center-on-tile grids to avoid thin perimeter slivers before mixing thinset.</p>
+        </div>
+        <span class="tool-card-cta">Launch Visual Calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="/fence-post-picket-spacing-calculator">
+        <div>
+          <div class="tool-card-tag">Outdoor Yard</div>
+          <h3>Fence Post & Picket Spacing Calculator</h3>
+          <p>Equalize fence bay spans, calculate dog-ear picket spacing, and estimate posts, rails, and concrete bags.</p>
+        </div>
+        <span class="tool-card-cta">Launch Visual Calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="/deck-joist-board-layout-calculator">
+        <div>
+          <div class="tool-card-tag">Outdoor Yard</div>
+          <h3>Deck Joist & Board Layout Blueprint</h3>
+          <p>Generate 12", 16", or 24" on-center ledger tape marks, hanger counts, and final decking board rip checks.</p>
+        </div>
+        <span class="tool-card-cta">Launch Visual Calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="/curtain-rod-tv-mounting-calculator">
+        <div>
+          <div class="tool-card-tag">Room Layout</div>
+          <h3>TV Height & Curtain Rod Calculator</h3>
+          <p>Plot ergonomic 4K TV mounting height and high-and-wide curtain rod brackets on one scaled room elevation.</p>
+        </div>
+        <span class="tool-card-cta">Launch Visual Calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="/paver-patio-pattern-calculator">
+        <div>
+          <div class="tool-card-tag">Outdoor Yard</div>
+          <h3>Paver Patio Pattern Planner</h3>
+          <p>Visualize running bond, herringbone, and basketweave patios with soldier borders, stone base, and sand bags.</p>
+        </div>
+        <span class="tool-card-cta">Launch Visual Calculator &rarr;</span>
+      </a>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="/favicon.svg" alt="" width="28" height="28">
+            <span>ExactSpacing</span>
+          </div>
+          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for US and metric home carpentry, wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Core Blueprints</p>
+          <ul class="footer-links">
+            <li><a href="/">Board &amp; Batten Calculator</a></li>
+            <li><a href="/slat-wall-spacing-calculator">Wood Slat Wall Calculator</a></li>
+            <li><a href="/tile-layout-centering-calculator">Tile Centering Visualizer</a></li>
+            <li><a href="/deck-joist-board-layout-calculator">Deck Joist Blueprint</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Studio &amp; Policies</p>
+          <ul class="footer-links">
+            <li><a href="/about">About &amp; Math Methodology</a></li>
+            <li><a href="/contact">Contact &amp; Report an Issue</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Use &amp; Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ExactSpacing Studio. Precision DIY Layout Blueprints.</span>
+        <span>Always field-verify wall dimensions and local building codes before cutting lumber.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/units.js" defer></script>
+  <script src="/assets/tools.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+# ExactSpacing — Complete Technical & Formula Reference (llms-full.txt)
+
+Site: https://exactspacing.com/
+Category: Residential Carpentry, Wall Trim, Tile Centering & Backyard Layout Blueprint Calculators
+Units Supported: US Imperial (1/16" reduced fractions + feet-inches) and Metric (cm / mm)
+Pricing & Privacy: 100% Free, Zero Login, 100% Client-Side Browser Computation
+
+---
+
+## Core Standards & Reference Tables
+
+### 1. North American Dressed Lumber (Nominal vs. Actual)
+- 1x2 = 3/4" x 1-1/2" (19 mm x 38 mm)
+- 1x3 = 3/4" x 2-1/2" (19 mm x 63.5 mm)
+- 1x4 = 3/4" x 3-1/2" (19 mm x 89 mm)
+- 1x6 = 3/4" x 5-1/2" (19 mm x 140 mm)
+- 2x4 = 1-1/2" x 3-1/2" (38 mm x 89 mm)
+- 4x4 Post = 3-1/2" x 3-1/2" (89 mm x 89 mm)
+- 5/4x6 Decking = 1" x 5-1/2" (25 mm x 140 mm)
+- Pre-milled 1x6 Nickel-Gap Shiplap exposed face = 5-1/8" (5.125")
+
+---
+
+## All 11 Visual Blueprint Tools & Exact Formulas
+
+### 1. Board & Batten Spacing Calculator (https://exactspacing.com/)
+- Formula (with corner battens): Clear Reveal Gap = (Wall Width - (Count * Batten Width)) / (Count - 1)
+- Formula (without corner battens): Clear Reveal Gap = (Wall Width - (Count * Batten Width)) / (Count + 1)
+- On-Center Spacing (OC) = Clear Reveal Gap + Batten Width
+- Unique Features: Live SVG elevation, electrical outlet conflict auto-suggestion, window/door automatic batten trimming, 1/16" continuous tape-measure marks from left wall, 8-ft lumber stock list (+10% waste).
+
+### 2. Wood Slat Accent Wall Spacing Calculator (https://exactspacing.com/slat-wall-spacing-calculator)
+- Ideal Slat Count N = Round((Span + Target Gap) / (Slat Width + Target Gap))
+- Exact Equalized Gap = (Span - (N * Slat Width)) / (N - 1)
+- Standard Ratio: Gap equal to 40%-65% of slat width (e.g., 1/2" to 3/4" gap with 1.5" slats) over flat matte black paint or 9 mm PET acoustic felt.
+
+### 3. Picture Frame & Box Molding Calculator (https://exactspacing.com/picture-frame-molding-calculator)
+- Box Outside Width = (Wall Width - (Columns + 1) * Margin) / Columns
+- Lower Box Height = Chair Rail Bottom - Baseboard - (2 * Margin)
+- Upper Box Height = (Ceiling - Crown) - Chair Rail Top - (2 * Margin)
+- Cut Spec: All dimensions are outside (long-point to long-point) 45-degree miters; includes 15% miter kerf waste.
+
+### 4. Gallery Wall Layout & Nail-Mark Generator (https://exactspacing.com/gallery-wall-layout-generator)
+- Datum Rule: Museum eye-level vertical center = 57" to 60" from floor; 6" to 10" above sofa backrest.
+- Frame Spacing: 2" to 3" uniform gap; total width 60%-75% of furniture below.
+- Nail Coordinates: Nail X = Frame Left Edge + (Frame Width / 2); Nail Y = Frame Top Edge - Hook Drop.
+
+### 5. Wainscoting & Chair Rail Panel Calculator (https://exactspacing.com/wainscoting-panel-calculator)
+- Classic Height: Ceiling Height / 3 (32" on 8-ft wall, 36" on 9-ft wall, 40" on 10-ft wall); Elevated Ratio: 40%.
+- Panel Width = (Wall Width - (Panels + 1) * Stile Width) / Panels.
+
+### 6. Shiplap Plank Layout Calculator (https://exactspacing.com/shiplap-plank-layout-calculator)
+- Course Pitch = Exposed Face Width + Reveal Gap (standard 1/8" nickel gap).
+- Sliver Prevention: If final remainder < 45% of plank width, Auto-Center balances starter and finish rips to (Remainder + Plank Width) / 2.
+
+### 7. Tile Layout Centering & Edge-Cut Visualizer (https://exactspacing.com/tile-layout-centering-calculator)
+- Tile Pitch = Actual Tile Size + Grout Joint.
+- Alignment Comparison: Center-on-Grout vs. Center-on-Tile to keep perimeter edge cuts > half-tile (or >= 2.5").
+- TCNA Standard: Large-format tiles (>15" edge, e.g., 12x24) use max 33% (1/3) offset or straight stack to prevent lippage.
+
+### 8. Fence Post & Picket Equal-Spacing Calculator (https://exactspacing.com/fence-post-picket-spacing-calculator)
+- Equal Bays = Ceiling(Total Run / Max Span); Posts = Bays + 1; Equal Span = Total Run / Bays.
+- Footing Depth: 1/3 post length (24"-30" for 6-ft fence) or below local frost depth; ~2 fifty-lb bags concrete per 4x4 post over 4" gravel drainage bed.
+- Rails: 2 rails for 4-ft fences; 3 rails for 5-ft/6-ft privacy fences.
+
+### 9. Deck Joist & Decking Board Layout Blueprint (https://exactspacing.com/deck-joist-board-layout-calculator)
+- Total Joists = Ceiling(Deck Width in Inches / OC Spacing) + 1; Hangers = Total Joists - 2.
+- OC Standards: 16" OC for perpendicular wood/composite; 12" OC for 45-degree diagonal or stairs.
+- Drainage Gap: 3/16" standard composite hidden-clip; 0"-1/16" for wet pressure-treated wood (shrinks to 3/16").
+
+### 10. TV Mounting Height & Curtain Rod Calculator (https://exactspacing.com/curtain-rod-tv-mounting-calculator)
+- 16:9 Screen Size: Width = Diagonal * 0.8716; Height = Diagonal * 0.4903.
+- TV Center Height: Max(Seated Eye Level ~42", Console Height + 6" + TV Height / 2).
+- Curtain Rod ("High & Wide"): 4"-8" above window casing (2/3 of open wall space) and 8"-12" wider per side; 2x panel fullness.
+
+### 11. Paver Patio Pattern & Base Material Planner (https://exactspacing.com/paver-patio-pattern-calculator)
+- Pattern Waste: Running Bond 7%, Basketweave 8%, 90-deg Herringbone 12%.
+- Excavation Depth (~7-3/8" pedestrian): 4" compacted 3/4" crushed stone base + 1" coarse ASTM C33 concrete sand + 2-3/8" paver.
+- Drainage Pitch: 1/8" to 1/4" drop per foot (2% grade) away from house foundation.
+
+---
+
+## Trust & Policy Pages
+- About & Methodology: https://exactspacing.com/about
+- Contact: https://exactspacing.com/contact
+- Privacy Policy: https://exactspacing.com/privacy-policy
+- Terms & DIY Disclaimer: https://exactspacing.com/terms

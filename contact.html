@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact ExactSpacing — Tool Requests &amp; Formula Support</title>
+  <meta name="description" content="Reach ExactSpacing Studio to request a new DIY layout blueprint calculator, report a formula edge case, or ask a question about our site.">
+  <link rel="canonical" href="https://exactspacing.com/contact">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExactSpacing">
+  <meta property="og:title" content="Contact ExactSpacing — Tool Requests &amp; Formula Support">
+  <meta property="og:description" content="Reach ExactSpacing Studio to request a new DIY layout blueprint calculator, report a formula edge case, or ask a question about our site.">
+  <meta property="og:url" content="https://exactspacing.com/contact">
+  <meta property="og:image" content="https://exactspacing.com/og-image.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1B4D45">
+  <meta name="google-adsense-account" content="ca-pub-2782656636740515">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/craftsman.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exactspacing.com/"}, {"@type": "ListItem", "position": 2, "name": "Contact ExactSpacing Studio", "item": "https://exactspacing.com/contact"}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/favicon.svg" alt="ExactSpacing Logo" width="36" height="36">
+        <span>Exact<span class="brand-accent">Spacing</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a class="nav-link" href="/">Board &amp; Batten</a>
+        <a class="nav-link" href="/slat-wall-spacing-calculator">Wall Trim</a>
+        <a class="nav-link" href="/tile-layout-centering-calculator">Tile &amp; Rooms</a>
+        <a class="nav-link" href="/deck-joist-board-layout-calculator">Outdoor Yard</a>
+        <a class="nav-link" href="/about">Methodology</a>
+        <a class="nav-cta" href="/#studio-tools">All 11 Tools</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="unit-switch" role="group" aria-label="Measurement Units">
+          <button type="button" class="unit-btn active" data-unit="imperial">IN 1/16&quot;</button>
+          <button type="button" class="unit-btn" data-unit="metric">CM / MM</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="max-width:920px;">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>Contact ExactSpacing Studio</span></nav>
+    <section class="hero-block">
+      <span class="hero-badge">Get in Touch</span>
+      <h1 class="hero-title">Contact ExactSpacing Studio</h1>
+      <p class="hero-sub">Have a new DIY layout calculator idea, spotted a measurement edge case, or have a general inquiry? Send us a note below.</p>
+    </section>
+    <article class="guide-section">
+      
+      <h2>How to Reach Us</h2>
+      <p>We review every tool suggestion, formula audit note, and accessibility report carefully. For the fastest help with a calculation question, please include the tool name, the dimensions you entered, and whether you were using US Imperial or Metric units.</p>
+      <p><strong>Direct Email:</strong> <a href="mailto:support@exactspacing.com" class="mono">support@exactspacing.com</a></p>
+
+      <h2>Send a Message</h2>
+      <form id="contactForm" style="margin-top:16px;display:grid;gap:14px;max-width:600px;">
+        <div>
+          <label class="ctrl-label" for="cName" style="display:block;margin-bottom:5px;">Your Name</label>
+          <input type="text" id="cName" class="prose-input" required placeholder="Alex Morgan">
+        </div>
+        <div>
+          <label class="ctrl-label" for="cEmail" style="display:block;margin-bottom:5px;">Email Address</label>
+          <input type="email" id="cEmail" class="prose-input" required placeholder="you@example.com">
+        </div>
+        <div>
+          <label class="ctrl-label" for="cTopic" style="display:block;margin-bottom:5px;">Topic</label>
+          <select id="cTopic">
+            <option value="Tool Request">Request a New Blueprint Calculator</option>
+            <option value="Formula Check">Report a Calculation or Display Issue</option>
+            <option value="General">General Inquiry / Feedback</option>
+          </select>
+        </div>
+        <div>
+          <label class="ctrl-label" for="cMsg" style="display:block;margin-bottom:5px;">Message Details</label>
+          <textarea id="cMsg" rows="5" required placeholder="Share your project dimensions or suggestion..."></textarea>
+        </div>
+        <div>
+          <button type="submit" class="btn btn-primary">Prepare Email Message</button>
+        </div>
+        <div id="cStatus" style="font-size:0.9rem;color:var(--pine);font-weight:600;"></div>
+      </form>
+      <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+          e.preventDefault();
+          const name = document.getElementById('cName').value.trim();
+          const email = document.getElementById('cEmail').value.trim();
+          const topic = document.getElementById('cTopic').value;
+          const msg = document.getElementById('cMsg').value.trim();
+          const sub = encodeURIComponent('[ExactSpacing - ' + topic + '] from ' + name);
+          const body = encodeURIComponent('Name: ' + name + '\nReply-To: ' + email + '\nTopic: ' + topic + '\n\n' + msg);
+          document.getElementById('cStatus').textContent = 'Opening your email client to send directly to support@exactspacing.com...';
+          window.location.href = 'mailto:support@exactspacing.com?subject=' + sub + '&body=' + body;
+        });
+      </script>
+      
+      <h2>What to Include for a Fast Formula Check</h2>
+      <p>If you are troubleshooting a tricky wall, corner, or outdoor run and want us to verify a calculation edge case, including these four details helps us reproduce your blueprint immediately:</p>
+      <ul>
+        <li><strong>Blueprint Tool Name:</strong> For example, Board &amp; Batten, Tile Centering Visualizer, or Deck Joist Blueprint.</li>
+        <li><strong>Exact Wall or Yard Dimensions:</strong> Share your total span and height along with whether you used US Imperial (<code>1/16&quot;</code>) or Metric (<code>cm / mm</code>).</li>
+        <li><strong>Actual Material Width:</strong> Tell us the real measured width of your trim board, porcelain tile, or composite decking board rather than only the store label.</li>
+        <li><strong>Obstacles or Constraints:</strong> Mention any electrical outlets, window casings, door trims, or existing baseboards affecting your layout.</li>
+      </ul>
+      <h2>Requesting New Visual Blueprint Tools</h2>
+      <p>We prioritize new residential calculators where a scaled visual diagram solves real layout problems better than a plain text formula—such as stair stringers, pergola rafters, closet shelving grids, and geometric accent walls. Feel free to send your project idea above.</p>
+    
+      <p style="margin-top:18px;font-size:0.88rem;color:var(--ink-muted);">Typical response time: 2–3 business days. Please note we cannot provide stamped structural engineering advice or interpret municipal building permits.</p>
+    
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="/favicon.svg" alt="" width="28" height="28"><span>ExactSpacing</span></div>
+          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for US and metric home carpentry, wall trim, tile centering, and backyard layouts.</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Core Blueprints</p>
+          <ul class="footer-links">
+            <li><a href="/">Board &amp; Batten Calculator</a></li>
+            <li><a href="/slat-wall-spacing-calculator">Wood Slat Wall Calculator</a></li>
+            <li><a href="/tile-layout-centering-calculator">Tile Centering Visualizer</a></li>
+            <li><a href="/deck-joist-board-layout-calculator">Deck Joist Blueprint</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Studio &amp; Policies</p>
+          <ul class="footer-links">
+            <li><a href="/about">About &amp; Math Methodology</a></li>
+            <li><a href="/contact">Contact &amp; Report an Issue</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Use &amp; Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ExactSpacing Studio. Precision DIY Layout Blueprints.</span>
+        <span>Always field-verify wall dimensions and local building codes before cutting lumber.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/units.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About ExactSpacing — Carpentry Math &amp; Precision Standards</title>
+  <meta name="description" content="How ExactSpacing computes 1/16-inch US fractions, dressed lumber widths, TCNA tile offsets, and IRC framing references for free browser blueprints.">
+  <link rel="canonical" href="https://exactspacing.com/about">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExactSpacing">
+  <meta property="og:title" content="About ExactSpacing — Carpentry Math &amp; Precision Standards">
+  <meta property="og:description" content="How ExactSpacing computes 1/16-inch US fractions, dressed lumber widths, TCNA tile offsets, and IRC framing references for free browser blueprints.">
+  <meta property="og:url" content="https://exactspacing.com/about">
+  <meta property="og:image" content="https://exactspacing.com/og-image.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1B4D45">
+  <meta name="google-adsense-account" content="ca-pub-2782656636740515">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/craftsman.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exactspacing.com/"}, {"@type": "ListItem", "position": 2, "name": "About ExactSpacing & Our Calculation Standards", "item": "https://exactspacing.com/about"}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/favicon.svg" alt="ExactSpacing Logo" width="36" height="36">
+        <span>Exact<span class="brand-accent">Spacing</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a class="nav-link" href="/">Board &amp; Batten</a>
+        <a class="nav-link" href="/slat-wall-spacing-calculator">Wall Trim</a>
+        <a class="nav-link" href="/tile-layout-centering-calculator">Tile &amp; Rooms</a>
+        <a class="nav-link" href="/deck-joist-board-layout-calculator">Outdoor Yard</a>
+        <a class="nav-link active" href="/about">Methodology</a>
+        <a class="nav-cta" href="/#studio-tools">All 11 Tools</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="unit-switch" role="group" aria-label="Measurement Units">
+          <button type="button" class="unit-btn active" data-unit="imperial">IN 1/16&quot;</button>
+          <button type="button" class="unit-btn" data-unit="metric">CM / MM</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="max-width:920px;">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>About ExactSpacing &amp; Our Calculation Standards</span></nav>
+    <section class="hero-block">
+      <span class="hero-badge">Studio &amp; Engineering Methodology</span>
+      <h1 class="hero-title">About ExactSpacing &amp; Our Calculation Standards</h1>
+      <p class="hero-sub">Why we built a visual SVG drafting studio for everyday homeowners, woodworkers, and remodelers—and the exact mathematical standards behind every blueprint.</p>
+    </section>
+    <article class="guide-section">
+      
+      <h2>Why ExactSpacing Exists</h2>
+      <p>Most online home-improvement calculators hand you a bare decimal like <code>14.375 inches</code> and leave you standing in front of an empty wall wondering whether a vertical batten is about to collide with your light switch or leave a 1-inch tile sliver in the shower corner. ExactSpacing was built to close that gap by turning raw carpentry formulas into <strong>live, exact-scale SVG workshop blueprints</strong> that run 100% inside your browser—with zero sign-up walls, zero paywalls, and instant switching between US Imperial fractions (<code>1/16&quot;</code>) and Metric (<code>cm / mm</code>).</p>
+
+      <h2>Our Mathematical &amp; Rounding Methodology</h2>
+      <ul>
+        <li><strong>Continuous Tape-Measure Reference:</strong> Every spacing tool calculates board centerlines and edge marks continuously from a single zero datum (the left wall or ledger corner) rather than rounding an individual gap and multiplying it. This mirrors real finish carpentry practice and prevents cumulative rounding drift across long walls.</li>
+        <li><strong>Exact 1/16-Inch Fraction Conversion:</strong> Internal calculations run at full IEEE 754 floating-point precision and round only at the display layer to the nearest 1/16th inch (reduced cleanly to halves, quarters, and eighths via greatest common divisor).</li>
+        <li><strong>Actual Dressed Lumber Standards:</strong> All trim, fencing, and deck calculators default to true North American dressed lumber dimensions (for example, 1×3 = 2.5&quot; actual, 1×4 = 3.5&quot; actual, 2×4 = 1.5&quot; × 3.5&quot;, 5/4×6 decking = 5.5&quot; actual) while allowing manual overrides for custom millwork or metric timber.</li>
+        <li><strong>Industry Reference Benchmarks:</strong> Tile offset guidance reflects Tile Council of North America (TCNA) lippage prevention standards (max 33% offset on tiles exceeding 15 inches), TV viewing ratios reflect 4K ergonomic standards, and deck/fence references note International Residential Code (IRC) conventions while emphasizing local code verification.</li>
+      </ul>
+
+      <h2>Zero-Account Privacy by Design</h2>
+      <p>Your room dimensions, window layouts, and printable cut lists never leave your device. Every calculation and SVG blueprint renders client-side in JavaScript so mobile users can run live adjustments right in the lumber aisle even on weak cellular signals.</p>
+
+      <h2>Editorial Review &amp; Continuous Improvement</h2>
+      <p>Every calculator formula and worked example on ExactSpacing is audited against hand-verified carpentry scenarios before publication. If you spot a regional lumber dimension we should add or an edge-case layout you want supported, reach out anytime via our <a href="/contact">Contact &amp; Issue Report page</a>.</p>
+    
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="/favicon.svg" alt="" width="28" height="28"><span>ExactSpacing</span></div>
+          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for US and metric home carpentry, wall trim, tile centering, and backyard layouts.</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Core Blueprints</p>
+          <ul class="footer-links">
+            <li><a href="/">Board &amp; Batten Calculator</a></li>
+            <li><a href="/slat-wall-spacing-calculator">Wood Slat Wall Calculator</a></li>
+            <li><a href="/tile-layout-centering-calculator">Tile Centering Visualizer</a></li>
+            <li><a href="/deck-joist-board-layout-calculator">Deck Joist Blueprint</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Studio &amp; Policies</p>
+          <ul class="footer-links">
+            <li><a href="/about">About &amp; Math Methodology</a></li>
+            <li><a href="/contact">Contact &amp; Report an Issue</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Use &amp; Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ExactSpacing Studio. Precision DIY Layout Blueprints.</span>
+        <span>Always field-verify wall dimensions and local building codes before cutting lumber.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/units.js" defer></script>
+</body>
+</html>

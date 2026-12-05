@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tile Layout Centering Calculator — Edge-Cut Visualizer</title>
+  <meta name="description" content="Compare Center-on-Grout vs. Center-on-Tile on a live SVG grid for brick, stacked, and 1/3 offset layouts to prevent thin corner tile slivers.">
+  <link rel="canonical" href="https://exactspacing.com/tile-layout-centering-calculator">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExactSpacing">
+  <meta property="og:title" content="Tile Layout Centering Calculator — Edge-Cut Visualizer">
+  <meta property="og:description" content="Compare Center-on-Grout vs. Center-on-Tile on a live SVG grid for brick, stacked, and 1/3 offset layouts to prevent thin corner tile slivers.">
+  <meta property="og:url" content="https://exactspacing.com/tile-layout-centering-calculator">
+  <meta property="og:image" content="https://exactspacing.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tile Layout Centering Calculator — Edge-Cut Visualizer">
+  <meta name="twitter:description" content="Compare Center-on-Grout vs. Center-on-Tile on a live SVG grid for brick, stacked, and 1/3 offset layouts to prevent thin corner tile slivers.">
+  <meta name="twitter:image" content="https://exactspacing.com/og-image.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1B4D45">
+  <meta name="google-adsense-account" content="ca-pub-2782656636740515">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/craftsman.css">
+  <!-- Microsoft Clarity: Paste your Clarity project script here on Day 1 launch -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tile Layout Centering & Edge-Cut Visualizer", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/tile-layout-centering-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Compare Center-on-Grout vs. Center-on-Tile on a live SVG grid for brick, stacked, and 1/3 offset layouts to prevent thin corner tile slivers.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exactspacing.com/"}, {"@type": "ListItem", "position": 2, "name": "Tile Layout Centering Visualizer", "item": "https://exactspacing.com/tile-layout-centering-calculator"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I center tile on a grout line or the middle of a tile?", "acceptedAnswer": {"@type": "Answer", "text": "Test both options in the visualizer above. Choose whichever leaves left and right perimeter cuts larger than half a tile width—or at minimum 2.5 inches—so corners stay clean and easy to cut on a wet saw."}}, {"@type": "Question", "name": "Why can't large 12×24 tiles be laid in a 50% brick pattern?", "acceptedAnswer": {"@type": "Answer", "text": "Kiln-fired tiles longer than 15 inches have slight inherent warpage at the center. The Tile Council of North America (TCNA) recommends a maximum 33% (1/3) offset or straight stacked grid to prevent uneven lippage between adjacent edges."}}, {"@type": "Question", "name": "How much extra tile should I buy for cuts and breakage?", "acceptedAnswer": {"@type": "Answer", "text": "Order 10% extra for straight stacked grids, 12% to 15% for running bond or 1/3 offset layouts, and 15% to 20% for diagonal, herringbone, or rooms with lots of alcoves and niches."}}, {"@type": "Question", "name": "How do I keep a shower wall level when the bathtub slopes?", "acceptedAnswer": {"@type": "Answer", "text": "Place a level ledger board across the wall at the height of the second row minus 1/8 inch. Tile upward from the dead-level ledger, then remove the ledger the next day and scribe-cut the bottom row individually to follow the tub slope."}}, {"@type": "Question", "name": "What grout joint size is best for rectified porcelain tile?", "acceptedAnswer": {"@type": "Answer", "text": "Rectified tiles have precision-ground edges and can be set with tight 1/16-inch to 1/8-inch grout lines, provided the substrate is very flat and you use a tile leveling clip system."}}]}</script>
+</head>
+<body data-tool="tile-layout">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/favicon.svg" alt="ExactSpacing Logo" width="36" height="36">
+        <span>Exact<span class="brand-accent">Spacing</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a class="nav-link" href="/">Board &amp; Batten</a>
+        <a class="nav-link" href="/slat-wall-spacing-calculator">Wall Trim</a>
+        <a class="nav-link active" href="/tile-layout-centering-calculator">Tile &amp; Rooms</a>
+        <a class="nav-link" href="/deck-joist-board-layout-calculator">Outdoor Yard</a>
+        <a class="nav-link" href="/about">Methodology</a>
+        <a class="nav-cta" href="/#studio-tools">All 11 Tools</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="unit-switch" role="group" aria-label="Measurement Units">
+          <button type="button" class="unit-btn active" data-unit="imperial">IN 1/16&quot;</button>
+          <button type="button" class="unit-btn" data-unit="metric">CM / MM</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>/</span> <span>Tile Layout Centering Visualizer</span>
+  </nav>
+    <section class="hero-block">
+      <div class="hero-top-row">
+        <div>
+          <span class="hero-badge">Shower, Wall &amp; Floor Tile Visualizer</span>
+          <h1 class="hero-title">Tile Layout Centering &amp; Edge-Cut Visualizer</h1>
+          <p class="hero-sub">Preview straight grid, 50% brick running bond, and 1/3 offset layouts before mixing thinset—instantly compare Center-on-Grout vs. Center-on-Tile to eliminate perimeter slivers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="workbench" aria-label="Interactive Blueprint Calculator">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Surface &amp; Tile Dimensions</h2>
+          <span class="mono" style="font-size:0.78rem;color:var(--ink-soft);">Live Sync</span>
+        </div>
+        
+      <div class="ctrl-group">
+        <div class="ctrl-label-row"><label class="ctrl-label" for="tlWidth">Surface Width (in)</label><span class="ctrl-readout" id="tlWidthOut">60"</span></div>
+        <input type="range" id="tlWidth" min="18" max="240" step="0.5" value="60">
+      </div>
+      <div class="ctrl-group">
+        <div class="ctrl-label-row"><label class="ctrl-label" for="tlHeight">Surface Height / Length (in)</label><span class="ctrl-readout" id="tlHeightOut">96"</span></div>
+        <input type="range" id="tlHeight" min="18" max="240" step="0.5" value="96">
+      </div>
+      <div class="ctrl-row-2 ctrl-group">
+        <div>
+          <label class="ctrl-label" for="tlTileW">Tile Width (in)</label>
+          <input type="number" id="tlTileW" min="2" max="48" step="0.25" value="12">
+        </div>
+        <div>
+          <label class="ctrl-label" for="tlTileH">Tile Height (in)</label>
+          <input type="number" id="tlTileH" min="2" max="48" step="0.25" value="6">
+        </div>
+      </div>
+      <div class="ctrl-row-2 ctrl-group">
+        <div>
+          <label class="ctrl-label" for="tlGrout">Grout Joint (in)</label>
+          <select id="tlGrout">
+            <option value="0.0625">1/16" (Rectified)</option>
+            <option value="0.125" selected>1/8" (Standard)</option>
+            <option value="0.1875">3/16" (Large Format)</option>
+            <option value="0.25">1/4" (Rustic / Quarry)</option>
+          </select>
+        </div>
+        <div>
+          <label class="ctrl-label" for="tlPattern">Tile Bond Pattern</label>
+          <select id="tlPattern">
+            <option value="brick" selected>50% Running Bond (Subway)</option>
+            <option value="grid">Stacked Straight Grid</option>
+            <option value="third">1/3 Offset (Large Format)</option>
+          </select>
+        </div>
+      </div>
+      <div class="ctrl-group">
+        <label class="ctrl-label" for="tlCenterMode">Centerline Alignment Strategy</label>
+        <select id="tlCenterMode">
+          <option value="grout" selected>Center on Grout Joint (Even Tiles)</option>
+          <option value="tile">Center on Tile Middle (Odd Tiles)</option>
+        </select>
+      </div>
+      </div>
+
+      <div class="card">
+        <div id="tlAlert" class="alert-box alert-ok" style="display:flex;"></div>
+        <div class="kpi-grid">
+          
+      <div class="kpi-card highlight"><div class="kpi-label">Left / Right Edge Cut</div><div class="kpi-value" id="kpiSideCut">—</div><div class="kpi-note" id="kpiSideCut_note"></div></div>
+      <div class="kpi-card"><div class="kpi-label">Top / Bottom Cut</div><div class="kpi-value" id="kpiVertCut">—</div><div class="kpi-note" id="kpiVertCut_note"></div></div>
+      <div class="kpi-card"><div class="kpi-label">Tiles to Order</div><div class="kpi-value" id="kpiTiles">—</div><div class="kpi-note" id="kpiTiles_note"></div></div>
+      <div class="kpi-card"><div class="kpi-label">Total Coverage</div><div class="kpi-value" id="kpiArea">—</div><div class="kpi-note" id="kpiArea_note"></div></div>
+        </div>
+        <div class="blueprint-stage" id="blueprintStage">
+          <svg id="blueprintSvg" class="blueprint-svg" viewBox="0 0 760 430" role="img" aria-label="Tile Layout Centering &amp; Edge-Cut Visualizer visual diagram"></svg>
+        </div>
+        
+<div class="swatch-bar">
+  <div class="swatch-list" aria-label="Blueprint Finish Theme">
+    <button type="button" class="swatch-btn active" data-theme=""><span class="swatch-dot" style="background:#173F38"></span>Blueprint</button>
+    <button type="button" class="swatch-btn" data-theme="theme-navy"><span class="swatch-dot" style="background:#1E3247"></span>Navy</button>
+    <button type="button" class="swatch-btn" data-theme="theme-sage"><span class="swatch-dot" style="background:#4F6B5E"></span>Sage</button>
+    <button type="button" class="swatch-btn" data-theme="theme-clay"><span class="swatch-dot" style="background:#9F523B"></span>Clay</button>
+    <button type="button" class="swatch-btn" data-theme="theme-charcoal"><span class="swatch-dot" style="background:#343331"></span>Charcoal</button>
+  </div>
+  <div class="btn-row">
+    <button type="button" class="btn btn-outline btn-sm" id="btnDownloadSvg">Download SVG</button>
+    <button type="button" class="btn btn-primary btn-sm" id="btnPrint">Print Workshop Blueprint</button>
+  </div>
+</div>
+        <div class="marks-wrap">
+          <div class="marks-head">
+            <strong style="font-size:0.88rem;">Laser Centerlines &amp; Balanced Perimeter Cuts</strong>
+            <button type="button" class="btn btn-outline btn-sm" id="btnCopyMarks">Copy Layout Marks</button>
+          </div>
+          <div class="marks-grid" id="tapeMarks"></div>
+        </div>
+        <div class="cut-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Component</th><th>Quantity / Spec</th><th>Cut / Dimension</th><th>Workshop Notes</th></tr>
+            </thead>
+            <tbody id="cutListBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="aeo-box">
+      <div class="aeo-label">Quick Reference Answer</div>
+      <p>To center wall or floor tile without narrow edge slivers, snap a centerline at half the wall width and test both Center-on-Grout and Center-on-Tile alignments. Whichever alignment keeps perimeter edge cuts wider than half a tile (or at least 2.5 inches) is your winning layout.</p>
+    </div>
+
+    <article class="guide-section">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Verified Carpentry Formula</span><span>&middot;</span><span>1/16&quot; Imperial &amp; Metric Audited</span><span>&middot;</span><span>Updated <time datetime="2026-12-04">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
+      
+      <h2>Center-on-Grout vs. Center-on-Tile: The Pro Tile Setter&apos;s Secret</h2>
+      <p>The single biggest visual difference between a custom tiled shower and a rushed DIY job happens in the corners. If you start setting full tiles from the left wall, you risk ending with a razor-thin 1-inch sliver tucked into the right corner where walls are rarely plumb. Professional tile setters always work outward from a vertical laser centerline—and they test <strong>two competing alignments</strong> before spreading a single trowel of thinset:</p>
+      <div class="formula-box">
+        Tile Pitch = Actual Tile Size + Grout Joint Width<br>
+        Center-on-Grout Edge Cut = (Wall Width &divide; 2) mod Tile Pitch<br>
+        Center-on-Tile Edge Cut = ((Wall Width &divide; 2) &minus; (Tile Size &divide; 2) &minus; Grout) mod Tile Pitch
+      </div>
+      <p>Shifting your starting reference line by exactly <strong>half a tile width</strong> (switching between Center-on-Grout and Center-on-Tile) transforms an ugly 1-inch sliver on both walls into a bold, balanced 7-inch cut on both walls. Our live SVG visualizer highlights weak sliver cuts in soft red so you can flip the dropdown and lock the cleanest symmetry in two seconds.</p>
+
+      <h2>Two Worked US Tile Layout Examples</h2>
+      <div class="examples-grid">
+        <div class="example-card">
+          <h3>Example 1: Standard 60&quot; Alcove Tub Shower Back Wall (12&quot;×24&quot; Tile)</h3>
+          <p>Suppose you are laying 24&quot; wide × 12&quot; tall porcelain tiles horizontally across a 60&quot; tub surround with 1/8&quot; grout joints:</p>
+          <ul>
+            <li>Tile pitch = 24&quot; + 0.125&quot; = <strong>24.125&quot;</strong>; half-wall = <strong>30&quot;</strong>.</li>
+            <li><strong>Center-on-Grout:</strong> One full 24&quot; tile sits on each side of center, leaving a <strong>5 7/8&quot;</strong> cut in both corners (borderline narrow on a 24&quot; tile).</li>
+            <li><strong>Center-on-Tile:</strong> One centered 24&quot; tile spans 18&quot; to 42&quot;, leaving massive, balanced <strong>17 7/8&quot;</strong> edge tiles in both corners—zero slivers and dramatic visual calm.</li>
+          </ul>
+        </div>
+        <div class="example-card">
+          <h3>Example 2: 3&quot;×6&quot; Subway Tile Kitchen Backsplash (92&quot; Wide × 18&quot; High)</h3>
+          <p>Using a 50% running bond (brick) layout with 1/8&quot; grout lines (pitch = 6.125&quot; × 3.125&quot;):</p>
+          <ul>
+            <li>Half-width = 46&quot;. Dividing 46 &divide; 6.125 = 7 full tiles (42.875&quot;) + <strong>3 1/8&quot;</strong> cut on every even row.</li>
+            <li>Every alternate row shifts by half a tile, landing cleanly at full-edge or 6&quot; cuts with zero awkward 1/2&quot; chips around cabinets.</li>
+            <li>Total net area = 11.5 sq ft; adding 12% running-bond waste requires <strong>102 subway tiles</strong> (typically 3 boxes).</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Tile Pattern, Offset &amp; Waste Allowance Reference Table</h2>
+      <div class="cut-table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Tile Format &amp; Pattern</th><th>TCNA Recommended Offset</th><th>Typical Grout Joint</th><th>Order Waste %</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Subway Tile (3×6, 4×12)</strong></td><td>50% Running Bond or Stacked</td><td class="mono">1/16&quot; – 1/8&quot;</td><td class="mono">10% – 12%</td></tr>
+            <tr><td><strong>Large Format (12×24, 24×48)</strong></td><td>Max 33% (1/3 Offset) to prevent lippage</td><td class="mono">1/8&quot; – 3/16&quot;</td><td class="mono">15%</td></tr>
+            <tr><td><strong>Square Grid (12×12, 18×18)</strong></td><td>0% Straight Stacked</td><td class="mono">1/8&quot; – 3/16&quot;</td><td class="mono">10%</td></tr>
+            <tr><td><strong>Herringbone / Diagonal</strong></td><td>45° / 90° Interlock</td><td class="mono">1/8&quot;</td><td class="mono">15% – 20%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Critical Field Rules Before Mixing Thinset</h2>
+      <ul>
+        <li><strong>Never set 12&quot;×24&quot; tiles on a 50% brick offset:</strong> Long rectangular porcelain tiles naturally bow slightly in the kiln. Placing the highest center hump directly beside the lowest corner of the next row creates toe-stubbing lippage. Follow the TCNA <strong>1/3 (33%) offset</strong> or stacked grid rule instead.</li>
+        <li><strong>Measure the actual tile, not the box label:</strong> Many &ldquo;12×24&rdquo; metric porcelain tiles actually measure 11-3/4&quot; × 23-5/8&quot; (300 mm × 600 mm). Measure a real tile from your carton and enter that exact number above.</li>
+        <li><strong>Check shower niches and tub ledges vertically:</strong> When setting shower walls, dry-check where horizontal grout lines cross the bottom and top of your recessed shampoo niche. Nudging the horizontal ledger board by 1/2&quot; often aligns a full tile cleanly with the niche shelf.</li>
+        <li><strong>Leave a 1/8&quot; movement gap at corners:</strong> Never butt tile hard against adjacent walls or tub decks. Use 100% color-matched silicone caulk (not rigid grout) along every change of plane so seasonal framing movement does not crack joints.</li>
+      </ul>
+    
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+      <details class="faq-item"><summary>Should I center tile on a grout line or the middle of a tile?</summary><p>Test both options in the visualizer above. Choose whichever leaves left and right perimeter cuts larger than half a tile width—or at minimum 2.5 inches—so corners stay clean and easy to cut on a wet saw.</p></details>
+      <details class="faq-item"><summary>Why can&#x27;t large 12×24 tiles be laid in a 50% brick pattern?</summary><p>Kiln-fired tiles longer than 15 inches have slight inherent warpage at the center. The Tile Council of North America (TCNA) recommends a maximum 33% (1/3) offset or straight stacked grid to prevent uneven lippage between adjacent edges.</p></details>
+      <details class="faq-item"><summary>How much extra tile should I buy for cuts and breakage?</summary><p>Order 10% extra for straight stacked grids, 12% to 15% for running bond or 1/3 offset layouts, and 15% to 20% for diagonal, herringbone, or rooms with lots of alcoves and niches.</p></details>
+      <details class="faq-item"><summary>How do I keep a shower wall level when the bathtub slopes?</summary><p>Place a level ledger board across the wall at the height of the second row minus 1/8 inch. Tile upward from the dead-level ledger, then remove the ledger the next day and scribe-cut the bottom row individually to follow the tub slope.</p></details>
+      <details class="faq-item"><summary>What grout joint size is best for rectified porcelain tile?</summary><p>Rectified tiles have precision-ground edges and can be set with tight 1/16-inch to 1/8-inch grout lines, provided the substrate is very flat and you use a tile leveling clip system.</p></details>
+      </div>
+    </article>
+
+    
+
+    <section class="related-section">
+      <h2 style="font-family:var(--font-display);font-size:1.35rem;margin:0 0 4px;">Related Visual Blueprint Tools</h2>
+      <div class="related-grid">
+      <a class="tool-card" href="/paver-patio-pattern-calculator">
+        <div>
+          <div class="tool-card-tag">Outdoor Yard</div>
+          <h3>Paver Patio Pattern Planner</h3>
+          <p>Visualize running bond, herringbone, and basketweave patios with soldier borders, stone base, and sand bags.</p>
+        </div>
+        <span class="tool-card-cta">Open Blueprint Tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="/shiplap-plank-layout-calculator">
+        <div>
+          <div class="tool-card-tag">Wall Trim</div>
+          <h3>Shiplap Plank Layout Calculator</h3>
+          <p>Plan horizontal or vertical shiplap walls with auto-centering to eliminate ugly narrow sliver cuts.</p>
+        </div>
+        <span class="tool-card-cta">Open Blueprint Tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="/">
+        <div>
+          <div class="tool-card-tag">Wall Trim</div>
+          <h3>Board & Batten Spacing Calculator</h3>
+          <p>Live wall elevation blueprint with outlet conflict auto-fix, window/door batten trimming, and 1/16" tape marks.</p>
+        </div>
+        <span class="tool-card-cta">Open Blueprint Tool &rarr;</span>
+      </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="/favicon.svg" alt="" width="28" height="28">
+            <span>ExactSpacing</span>
+          </div>
+          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for US and metric home carpentry, wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Core Blueprints</p>
+          <ul class="footer-links">
+            <li><a href="/">Board &amp; Batten Calculator</a></li>
+            <li><a href="/slat-wall-spacing-calculator">Wood Slat Wall Calculator</a></li>
+            <li><a href="/tile-layout-centering-calculator">Tile Centering Visualizer</a></li>
+            <li><a href="/deck-joist-board-layout-calculator">Deck Joist Blueprint</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Studio &amp; Policies</p>
+          <ul class="footer-links">
+            <li><a href="/about">About &amp; Math Methodology</a></li>
+            <li><a href="/contact">Contact &amp; Report an Issue</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Use &amp; Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ExactSpacing Studio. Precision DIY Layout Blueprints.</span>
+        <span>Always field-verify wall dimensions and local building codes before cutting lumber.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/units.js" defer></script>
+  <script src="/assets/tools.js" defer></script>
+</body>
+</html>
