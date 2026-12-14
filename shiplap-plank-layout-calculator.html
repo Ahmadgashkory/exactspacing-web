@@ -24,13 +24,11 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#1B4D45">
-  <meta name="google-adsense-account" content="ca-pub-2782656636740515">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/craftsman.css">
-  <!-- Microsoft Clarity: Paste your Clarity project script here on Day 1 launch -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Shiplap Plank Layout & Sliver-Prevention Calculator", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/shiplap-plank-layout-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Plan horizontal or vertical shiplap walls with auto-centering to prevent narrow ceiling or corner slivers. Includes nickel-gap pitch and board count.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
+  <link rel="stylesheet" href="/assets/craftsman.20261214r1.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Shiplap Plank Layout & Sliver-Prevention Calculator", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/shiplap-plank-layout-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Plan horizontal or vertical shiplap walls with auto-centering to prevent narrow ceiling or corner slivers. Includes nickel-gap pitch and board count.", "datePublished": "2026-12-04", "dateModified": "2026-12-14", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exactspacing.com/"}, {"@type": "ListItem", "position": 2, "name": "Shiplap Plank Layout Calculator", "item": "https://exactspacing.com/shiplap-plank-layout-calculator"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the standard gap between shiplap boards?", "acceptedAnswer": {"@type": "Answer", "text": "A 1/8-inch gap—roughly the thickness of two stacked US nickels or a standard 1/8-inch tile spacer—is the classic nickel-gap reveal. Pre-milled shiplap has this shadow line machined into the tongue automatically."}}, {"@type": "Question", "name": "Should I start installing horizontal shiplap from the top or the bottom?", "acceptedAnswer": {"@type": "Answer", "text": "Most pros start from the bottom working upward so gravity seats each tongue firmly onto the spacers. However, always run the sliver-check calculation above first so you know whether to rip your bottom starter plank."}}, {"@type": "Question", "name": "How much extra shiplap should I buy for waste?", "acceptedAnswer": {"@type": "Answer", "text": "Add 10% for simple rectangular walls under 8 feet wide, and 12% to 15% for walls over 8 feet (which require staggered butt joints) or rooms with multiple windows and doors."}}, {"@type": "Question", "name": "Does horizontal or vertical shiplap make a room look bigger?", "acceptedAnswer": {"@type": "Answer", "text": "Vertical shiplap draws the eye upward and makes standard 8-foot ceilings feel significantly taller, while horizontal shiplap visually widens narrow hallways and compact powder rooms."}}, {"@type": "Question", "name": "Can I install shiplap directly over drywall without removing it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mark every wall stud at the top and bottom with painter's tape before you start, then fasten the planks through the drywall directly into the wood studs with 2-inch 18-gauge brad nails."}}]}</script>
 </head>
@@ -51,8 +49,8 @@
       </nav>
       <div style="display:flex;align-items:center;gap:10px;">
         <div class="unit-switch" role="group" aria-label="Measurement Units">
-          <button type="button" class="unit-btn active" data-unit="imperial">IN 1/16&quot;</button>
-          <button type="button" class="unit-btn" data-unit="metric">CM / MM</button>
+          <button type="button" class="unit-btn active" data-unit="imperial" aria-pressed="true" aria-label="Show results in inches and feet">IN 1/16&quot;</button>
+          <button type="button" class="unit-btn" data-unit="metric" aria-pressed="false" aria-label="Show results in metric units (inputs stay in inches and feet)">CM / MM</button>
         </div>
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
       </div>
@@ -75,6 +73,7 @@
     </section>
 
     <section class="workbench" aria-label="Interactive Blueprint Calculator">
+      <noscript><p class="noscript-note">This calculator needs JavaScript to compute results and draw the diagram. The guide, formulas, worked examples and FAQs below are still available without it.</p></noscript>
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">Wall &amp; Shiplap Plank Specs</h2>
@@ -95,7 +94,7 @@
           <select id="shPlankW">
             <option value="5.125">5 1/8" (Nickel-Gap 1×6)</option>
             <option value="5.5" selected>5 1/2" (Standard 1×6)</option>
-            <option value="7.25">7 1/4" (Wide 1×8)</option>
+            <option value="7.25">7 1/4" exposed face assumed (measure your 1×8)</option>
             <option value="6.0">6" (Plywood Rip)</option>
           </select>
         </div>
@@ -120,8 +119,8 @@
       </div>
 
       <div class="card">
-        <div id="shAlert" class="alert-box alert-ok" style="display:flex;"></div>
-        <div class="kpi-grid">
+        <div id="shAlert" class="alert-box alert-ok" role="status" aria-live="polite" style="display:flex;"></div>
+        <div class="kpi-grid" aria-live="polite">
           
       <div class="kpi-card highlight"><div class="kpi-label">Total Courses</div><div class="kpi-value" id="kpiRows">—</div><div class="kpi-note" id="kpiRows_note"></div></div>
       <div class="kpi-card"><div class="kpi-label">First Course Width</div><div class="kpi-value" id="kpiFirst">—</div><div class="kpi-note" id="kpiFirst_note"></div></div>
@@ -155,7 +154,7 @@
         <div class="cut-table-wrap">
           <table class="data-table">
             <thead>
-              <tr><th>Component</th><th>Quantity / Spec</th><th>Cut / Dimension</th><th>Workshop Notes</th></tr>
+              <tr><th scope="col">Component</th><th scope="col">Quantity / Spec</th><th scope="col">Cut / Dimension</th><th scope="col">Workshop Notes</th></tr>
             </thead>
             <tbody id="cutListBody"></tbody>
           </table>
@@ -165,20 +164,21 @@
 
     <div class="aeo-box">
       <div class="aeo-label">Quick Reference Answer</div>
-      <p>To avoid a thin sliver strip at the ceiling or corner when installing shiplap, divide the wall span by (Plank Face Width + Reveal Gap). If the remainder is less than 2 inches, rip the first and last courses equally to (Remainder + Full Plank Width) &divide; 2 so both edges finish cleanly.</p>
+      <p>To avoid a thin sliver strip at the ceiling or corner when installing shiplap, count courses as Ceiling((Span + Reveal Gap) &divide; (Plank Face Width + Reveal Gap)) &mdash; there is no trailing gap after the final course. If the final course would be less than 45% of the plank face width, rip the first and last courses equally to (Final Course + Full Plank Width) &divide; 2 so both edges finish cleanly.</p>
     </div>
 
     <article class="guide-section">
-      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Verified Carpentry Formula</span><span>&middot;</span><span>1/16&quot; Imperial &amp; Metric Audited</span><span>&middot;</span><span>Updated <time datetime="2026-12-04">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Planning calculator</span><span>&middot;</span><span>Inputs in inches/feet; optional metric output display</span><span>&middot;</span><span>Updated <time datetime="2026-12-14">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
       
       <h2>Why Checking Shiplap Remainder Math Saves Hours of Rework</h2>
       <p>Anyone who has nailed horizontal shiplap from the baseboard up without calculating the ceiling course knows the dread of reaching the top and realizing a 5/8-inch wedge is left against a wavy ceiling. Ripping a 12-foot narrow sliver cleanly—and nailing it without splitting the wood—is one of the hardest tasks in finish carpentry. By checking the exact course remainder first, you can rip your starter plank down slightly so both the bottom and top rows end up thick, symmetrical, and effortless to scribe.</p>
       <div class="formula-box">
         Effective Course Pitch = Exposed Plank Face Width + Reveal Gap<br>
-        Raw Remainder = Wall Span &minus; (Floor(Wall Span &divide; Pitch) &times; Pitch)<br>
-        Balanced Edge Rip (when Remainder &lt; 45% of Plank) = (Raw Remainder + Plank Face Width) &divide; 2
+        Courses = Ceiling((Wall Span + Reveal Gap) &divide; Pitch) &mdash; no trailing gap after the final course<br>
+        Final Course = Wall Span &minus; (Courses &minus; 1) &times; Pitch<br>
+        Balanced Edge Rip (when Final Course &lt; 45% of Plank, auto-center on) = (Final Course + Plank Face Width) &divide; 2
       </div>
-      <p>Be careful with store-bought rabbeted shiplap: a board sold as 1×6 shiplap measures 5-1/2&quot; across the back, but once the overlapping tongue slides under the neighboring plank, its <strong>exposed face coverage</strong> is typically <strong>5-1/8&quot; (5.125&quot;)</strong>. Always select the exposed face width rather than the gross board width so your row count stays dead-on.</p>
+      <p>Be careful with store-bought rabbeted shiplap: a board sold as 1×6 shiplap measures 5-1/2&quot; across the back, but once the overlapping tongue slides under the neighboring plank, its <strong>exposed face coverage</strong> is typically <strong>5-1/8&quot; (5.125&quot;)</strong>. Always select the exposed face width rather than the gross board width so your row count stays dead-on. The 7 1/4&quot; option assumes a 7 1/4&quot; exposed face; many pre-milled 1×8 boards expose less (see the table below), so measure your actual product &mdash; if it does not match an option, this calculator cannot model it exactly yet.</p>
 
       <h2>Two Worked Shiplap Layout Examples</h2>
       <div class="examples-grid">
@@ -190,6 +190,7 @@
             <li>Full rows = Floor(96 &divide; 5.625) = <strong>17 full rows</strong> (95.625&quot;).</li>
             <li><strong>Sliver alert!</strong> Raw remainder at ceiling = <strong>3/8&quot; (0.375&quot;)</strong>—impossible to nail cleanly.</li>
             <li><strong>Auto-Center Fix:</strong> (0.375 + 5.5) &divide; 2 = <strong>2 15/16&quot;</strong> starter row at floor and <strong>2 15/16&quot;</strong> finish row at ceiling across 18 total courses.</li>
+            <li>Each course is 144&quot; long, so it cannot come from a single 96&quot; plank: buy stock at least 144&quot; long for one piece per course, or splice 8-ft planks with staggered butt joints landed on studs or backing.</li>
           </ul>
         </div>
         <div class="example-card">
@@ -206,7 +207,7 @@
       <h2>Common Shiplap Coverage &amp; Waste Reference Table</h2>
       <div class="cut-table-wrap">
         <table class="data-table">
-          <thead><tr><th>Shiplap Material Type</th><th>Exposed Face</th><th>Built-In Gap?</th><th>Recommended Waste %</th></tr></thead>
+          <thead><tr><th scope="col">Shiplap Material Type</th><th scope="col">Exposed Face</th><th scope="col">Built-In Gap?</th><th scope="col">Recommended Waste %</th></tr></thead>
           <tbody>
             <tr><td><strong>Pre-Milled 1×6 Nickel-Gap</strong></td><td class="mono">5 1/8&quot; (5.125&quot;)</td><td>Yes (set gap to 0&quot;)</td><td class="mono">10% – 12%</td></tr>
             <tr><td><strong>Pre-Milled 1×8 Nickel-Gap</strong></td><td class="mono">6 3/4&quot; – 7&quot;</td><td>Yes (set gap to 0&quot;)</td><td class="mono">10% – 12%</td></tr>
@@ -275,7 +276,7 @@
             <img src="/favicon.svg" alt="" width="28" height="28">
             <span>ExactSpacing</span>
           </div>
-          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for US and metric home carpentry, wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
+          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for home carpentry (imperial inputs, optional metric output display), wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
         </div>
         <div class="footer-col">
           <p class="footer-heading">Core Blueprints</p>
@@ -287,7 +288,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <p class="footer-heading">Studio &amp; Policies</p>
+          <p class="footer-heading">Site &amp; Policies</p>
           <ul class="footer-links">
             <li><a href="/about">About &amp; Math Methodology</a></li>
             <li><a href="/contact">Contact &amp; Report an Issue</a></li>
@@ -297,12 +298,12 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 ExactSpacing Studio. Precision DIY Layout Blueprints.</span>
+        <span>&copy; 2026 ExactSpacing. Precision DIY Layout Blueprints.</span>
         <span>Always field-verify wall dimensions and local building codes before cutting lumber.</span>
       </div>
     </div>
   </footer>
-  <script src="/assets/units.js" defer></script>
-  <script src="/assets/tools.js" defer></script>
+  <script src="/assets/units.20261214r1.js" defer></script>
+  <script src="/assets/tools.20261214r1.js" defer></script>
 </body>
 </html>

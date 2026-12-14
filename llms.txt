@@ -1,6 +1,8 @@
-# ExactSpacing — Visual Home, Wall & Yard Layout Blueprint Studio
+# ExactSpacing — Visual Home, Wall & Yard Layout Calculators
 
-> Free browser-based visual SVG blueprint calculators for US Imperial (1/16" fractions) and Metric (cm/mm) DIY home carpentry, wall trim, tile centering, and backyard hardscape planning. Zero login required; all calculations run client-side.
+Last updated: 2026-12-14
+
+> Free browser-based DIY spacing calculators with proportional SVG diagrams (not physical scale). Inputs are in inches/feet; results can be displayed as 1/16" imperial fractions or in metric. No login; calculations run client-side. Planning aids only — measure your actual space and materials, and follow local codes and manufacturer instructions.
 
 ## Visual Wall & Trim Blueprint Tools
 - [Board & Batten Spacing Calculator](https://exactspacing.com/): Live SVG elevation with outlet conflict auto-fix, window/door batten trimming, 1/16" tape marks, and 8-ft board list.
@@ -10,13 +12,13 @@
 - [Shiplap Plank Layout Calculator](https://exactspacing.com/shiplap-plank-layout-calculator): Horizontal and vertical shiplap course planner with automatic centering to prevent narrow sliver strips.
 
 ## Room, Wall & Tile Visualizers
-- [Gallery Wall Layout & Nail-Mark Generator](https://exactspacing.com/gallery-wall-layout-generator): Museum 57"-60" eye-level frame clusters with exact X/Y nail coordinates adjusted for hook drop.
+- [Gallery Wall Layout & Nail-Mark Generator](https://exactspacing.com/gallery-wall-layout-generator): Museum 57"-60" eye-level frame clusters with X/Y nail-mark coordinates adjusted for hook drop.
 - [Tile Layout Centering & Edge-Cut Visualizer](https://exactspacing.com/tile-layout-centering-calculator): Side-by-side Center-on-Grout vs. Center-on-Tile SVG grid for straight, 50% brick, and 1/3 offset tile layouts.
 - [TV Mounting Height & Curtain Rod Calculator](https://exactspacing.com/curtain-rod-tv-mounting-calculator): Combined living-room elevation plotting ergonomic 4K TV eye level and high-and-wide curtain brackets.
 
-## Backyard & Structural Layout Blueprints
+## Backyard Layout Calculators (planning only, not structural design)
 - [Fence Post & Picket Equal-Spacing Calculator](https://exactspacing.com/fence-post-picket-spacing-calculator): Auto-equalized fence post spans, dog-ear picket spacing, rails, and 50-lb concrete bags.
-- [Deck Joist & Decking Board Blueprint](https://exactspacing.com/deck-joist-board-layout-calculator): 12"/16"/24" on-center ledger tape marks, joist hanger count, and final decking board rip check.
+- [Deck Joist & Decking Board Blueprint](https://exactspacing.com/deck-joist-board-layout-calculator): on-center layout marks and decking board layout planning; see the page for its scope and limits — not structural design.
 - [Paver Patio Pattern & Base Material Planner](https://exactspacing.com/paver-patio-pattern-calculator): Running bond, 90-degree herringbone, and basketweave SVG patterns with soldier border, gravel tons, and sand bags.
 
 ## Documentation & Policies
@@ -25,4 +27,4 @@
 - [Privacy Policy](https://exactspacing.com/privacy-policy)
 - [Terms of Use & DIY Disclaimer](https://exactspacing.com/terms)
 
-- [Full Technical Formulas & Lumber Standards (llms-full.txt)](https://exactspacing.com/llms-full.txt)
+- [Formula Reference (llms-full.txt)](https://exactspacing.com/llms-full.txt)
