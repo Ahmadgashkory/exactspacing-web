@@ -6,6 +6,9 @@
 /assets/craftsman.20261214r1.css
   Cache-Control: public, max-age=31536000, immutable
 
+/assets/craftsman.20261214m1.css
+  Cache-Control: public, max-age=31536000, immutable
+
 /assets/tools.20261214r1.js
   Cache-Control: public, max-age=31536000, immutable
 
