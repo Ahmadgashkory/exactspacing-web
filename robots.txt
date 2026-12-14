@@ -1,4 +1,5 @@
-# ExactSpacing — Search Engine, AdSense & AI Crawler Rules
+# ExactSpacing — search engines and AI crawlers are allowed
+# Note: a host-managed (Cloudflare) robots block, if enabled, can override/conflict with this file; keep the two in agreement.
 User-agent: *
 Allow: /
 

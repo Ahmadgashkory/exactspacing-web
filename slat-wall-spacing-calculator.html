@@ -24,13 +24,11 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#1B4D45">
-  <meta name="google-adsense-account" content="ca-pub-2782656636740515">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/craftsman.css">
-  <!-- Microsoft Clarity: Paste your Clarity project script here on Day 1 launch -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Wood Slat Accent Wall Spacing & Cut List Calculator", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/slat-wall-spacing-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Equalize vertical or horizontal wood slat gaps so your last slat lands flush. Get spacer jig width, acoustic felt sheets, and 8-ft board counts free.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
+  <link rel="stylesheet" href="/assets/craftsman.20261214r1.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Wood Slat Accent Wall Spacing & Cut List Calculator", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/slat-wall-spacing-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Equalize vertical or horizontal wood slat gaps so your last slat lands flush. Get spacer jig width, acoustic felt sheets, and 8-ft board counts free.", "datePublished": "2026-12-04", "dateModified": "2026-12-14", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exactspacing.com/"}, {"@type": "ListItem", "position": 2, "name": "Wood Slat Wall Spacing Calculator", "item": "https://exactspacing.com/slat-wall-spacing-calculator"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best spacing between wood slats on an accent wall?", "acceptedAnswer": {"@type": "Answer", "text": "A gap equal to roughly half the slat width is the sweet spot—for example, a 1/2-inch gap with 1-inch slats, or a 3/4-inch gap with 1.5-inch (1×2) slats. Equal 1:1 gaps also work well for wider modern partition screens."}}, {"@type": "Question", "name": "How many slats can I rip from one 4×8 sheet of plywood?", "acceptedAnswer": {"@type": "Answer", "text": "Factoring in a standard 1/8-inch table saw blade kerf, a 48-inch wide plywood sheet yields about 28 slats at 1.5 inches wide, or 24 slats at 1.75 inches wide, each 96 inches tall."}}, {"@type": "Question", "name": "Do I need acoustic felt behind a DIY wood slat wall?", "acceptedAnswer": {"@type": "Answer", "text": "Acoustic felt is optional for aesthetics—matte black paint looks similar from straight on—but 9 mm PET felt noticeably cuts echo in home offices and living rooms while hiding minor drywall imperfections."}}, {"@type": "Question", "name": "Can I install wood slats horizontally instead of vertically?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Switch the Orientation dropdown above to Horizontal Slats. Keep in mind that horizontal runs wider than 8 feet require staggered scarf joints (cut at 45 degrees) over wall studs so seams disappear."}}, {"@type": "Question", "name": "How do I handle light switches and outlets on a slat wall?", "acceptedAnswer": {"@type": "Answer", "text": "Turn off the breaker, remove the cover plate, add a box extender equal to your slat depth (typically 3/4 inch), and neatly trim the one or two slats that cross the box so the faceplate mounts flush on top of the wood."}}]}</script>
 </head>
@@ -51,8 +49,8 @@
       </nav>
       <div style="display:flex;align-items:center;gap:10px;">
         <div class="unit-switch" role="group" aria-label="Measurement Units">
-          <button type="button" class="unit-btn active" data-unit="imperial">IN 1/16&quot;</button>
-          <button type="button" class="unit-btn" data-unit="metric">CM / MM</button>
+          <button type="button" class="unit-btn active" data-unit="imperial" aria-pressed="true" aria-label="Show results in inches and feet">IN 1/16&quot;</button>
+          <button type="button" class="unit-btn" data-unit="metric" aria-pressed="false" aria-label="Show results in metric units (inputs stay in inches and feet)">CM / MM</button>
         </div>
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
       </div>
@@ -75,6 +73,7 @@
     </section>
 
     <section class="workbench" aria-label="Interactive Blueprint Calculator">
+      <noscript><p class="noscript-note">This calculator needs JavaScript to compute results and draw the diagram. The guide, formulas, worked examples and FAQs below are still available without it.</p></noscript>
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">Slat Wall Specifications</h2>
@@ -127,7 +126,7 @@
 
       <div class="card">
         
-        <div class="kpi-grid">
+        <div class="kpi-grid" aria-live="polite">
           
       <div class="kpi-card highlight"><div class="kpi-label">Total Slats</div><div class="kpi-value" id="kpiCount">—</div><div class="kpi-note" id="kpiCount_note"></div></div>
       <div class="kpi-card"><div class="kpi-label">Exact Equal Gap</div><div class="kpi-value" id="kpiGap">—</div><div class="kpi-note" id="kpiGap_note"></div></div>
@@ -161,7 +160,7 @@
         <div class="cut-table-wrap">
           <table class="data-table">
             <thead>
-              <tr><th>Component</th><th>Quantity / Spec</th><th>Cut / Dimension</th><th>Workshop Notes</th></tr>
+              <tr><th scope="col">Component</th><th scope="col">Quantity / Spec</th><th scope="col">Cut / Dimension</th><th scope="col">Workshop Notes</th></tr>
             </thead>
             <tbody id="cutListBody"></tbody>
           </table>
@@ -175,7 +174,7 @@
     </div>
 
     <article class="guide-section">
-      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Verified Carpentry Formula</span><span>&middot;</span><span>1/16&quot; Imperial &amp; Metric Audited</span><span>&middot;</span><span>Updated <time datetime="2026-12-04">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Planning calculator</span><span>&middot;</span><span>Inputs in inches/feet; optional metric output display</span><span>&middot;</span><span>Updated <time datetime="2026-12-14">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
       
       <h2>How Equalized Wood Slat Spacing Prevents Awkward Corner Cuts</h2>
       <p>When building a Scandinavian oak or walnut slat wall, using a fixed off-the-shelf 3/4-inch spacer block almost guarantees an ugly half-slat or gaping void at the far wall. Instead of forcing a rigid gap, professional millworkers adjust the shadow reveal by just 1/32&quot; to 1/16&quot; across dozens of bays—a micro-adjustment invisible to the human eye that lands your final slat crisp and flush against the right corner.</p>
@@ -195,7 +194,7 @@
             <li>Initial estimate = (120 + 0.75) &divide; (1.5 + 0.75) = 53.67 &rarr; round to <strong>54 slats</strong>.</li>
             <li>Combined slat width = 54 &times; 1.5&quot; = <strong>81.0&quot;</strong>.</li>
             <li>Remaining shadow space = 120&quot; &minus; 81.0&quot; = <strong>39.0&quot;</strong> across 53 gaps.</li>
-            <li>Exact gap = 39.0&quot; &divide; 53 = <strong>0.736&quot; (~3/4&quot;)</strong>.</li>
+            <li>Exact gap = 39.0&quot; &divide; 53 = <strong>0.736&quot;</strong>. Do not round the spacer to 3/4&quot;: that 0.014&quot; difference accumulates to about 3/4&quot; of error across 53 gaps. Rip the spacer jig to the 0.736&quot; decimal, or mark cumulative tape positions.</li>
             <li>Material order: 54 full 8-ft boards + 10% cull allowance for warped stock = <strong>60 boards</strong> plus 3 sheets of 4×8 acoustic felt.</li>
           </ul>
         </div>
@@ -205,7 +204,7 @@
           <ul>
             <li>Count = Round((48 + 0.5) &divide; 1.5) = <strong>32 slats</strong>.</li>
             <li>Exact gap = (48 &minus; 32) &divide; 31 = 16 &divide; 31 = <strong>0.516&quot; (~1/2&quot;)</strong>.</li>
-            <li>Because 32 slats create 31 bays, rip two scrap plywood spacer jigs to exact 1/2&quot; and verify total width against the repeating pitch marks every 5 slats.</li>
+            <li>Because 32 slats create 31 bays, rip two scrap plywood spacer jigs to the exact 0.516&quot; decimal (not 1/2&quot;, which would drift about 1/2&quot; across 31 gaps) and verify total width against the repeating pitch marks every 5 slats.</li>
           </ul>
         </div>
       </div>
@@ -213,7 +212,7 @@
       <h2>Popular Wood Slat Proportions &amp; Lumber Guide</h2>
       <div class="cut-table-wrap">
         <table class="data-table">
-          <thead><tr><th>Style Preset</th><th>Slat Width × Depth</th><th>Recommended Gap</th><th>Visual Effect &amp; Best Room</th></tr></thead>
+          <thead><tr><th scope="col">Style Preset</th><th scope="col">Slat Width × Depth</th><th scope="col">Recommended Gap</th><th scope="col">Visual Effect &amp; Best Room</th></tr></thead>
           <tbody>
             <tr><td><strong>Acoustic Studio Panel</strong></td><td class="mono">1&quot; × 3/4&quot;</td><td class="mono">1/2&quot; (12–13 mm)</td><td>High-density sound dampening for offices &amp; media walls</td></tr>
             <tr><td><strong>Classic Scandinavian</strong></td><td class="mono">1 1/2&quot; × 3/4&quot;</td><td class="mono">5/8&quot; – 3/4&quot;</td><td>Balanced rhythm for behind beds, sofas, and TVs</td></tr>
@@ -282,7 +281,7 @@
             <img src="/favicon.svg" alt="" width="28" height="28">
             <span>ExactSpacing</span>
           </div>
-          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for US and metric home carpentry, wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
+          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for home carpentry (imperial inputs, optional metric output display), wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
         </div>
         <div class="footer-col">
           <p class="footer-heading">Core Blueprints</p>
@@ -294,7 +293,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <p class="footer-heading">Studio &amp; Policies</p>
+          <p class="footer-heading">Site &amp; Policies</p>
           <ul class="footer-links">
             <li><a href="/about">About &amp; Math Methodology</a></li>
             <li><a href="/contact">Contact &amp; Report an Issue</a></li>
@@ -304,12 +303,12 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 ExactSpacing Studio. Precision DIY Layout Blueprints.</span>
+        <span>&copy; 2026 ExactSpacing. Precision DIY Layout Blueprints.</span>
         <span>Always field-verify wall dimensions and local building codes before cutting lumber.</span>
       </div>
     </div>
   </footer>
-  <script src="/assets/units.js" defer></script>
-  <script src="/assets/tools.js" defer></script>
+  <script src="/assets/units.20261214r1.js" defer></script>
+  <script src="/assets/tools.20261214r1.js" defer></script>
 </body>
 </html>

@@ -24,13 +24,11 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#1B4D45">
-  <meta name="google-adsense-account" content="ca-pub-2782656636740515">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/craftsman.css">
-  <!-- Microsoft Clarity: Paste your Clarity project script here on Day 1 launch -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Wainscoting & Chair Rail Panel Layout Calculator", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/wainscoting-panel-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Size wainscoting height with the classic 1/3 ceiling rule, divide any wall into equal shaker panels, and print exact stile and rail cut lengths.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
+  <link rel="stylesheet" href="/assets/craftsman.20261214r1.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Wainscoting & Chair Rail Panel Layout Calculator", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/wainscoting-panel-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Size wainscoting height with the classic 1/3 ceiling rule, divide any wall into equal shaker panels, and print exact stile and rail cut lengths.", "datePublished": "2026-12-04", "dateModified": "2026-12-14", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exactspacing.com/"}, {"@type": "ListItem", "position": 2, "name": "Wainscoting & Chair Rail Calculator", "item": "https://exactspacing.com/wainscoting-panel-calculator"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How high should wainscoting be on an 8-foot wall?", "acceptedAnswer": {"@type": "Answer", "text": "Classic proportion places wainscoting at 32 inches (exactly one-third of 96 inches), though 34 to 36 inches is equally popular in dining rooms so chair backs hit the wood rail instead of scuffing drywall."}}, {"@type": "Question", "name": "What is the difference between wainscoting and board and batten?", "acceptedAnswer": {"@type": "Answer", "text": "Wainscoting covers the lower third of a wall (typically 32 to 42 inches high) with framed shaker panels, beadboard, or raised panels topped by a chair rail. Board and batten generally runs higher—two-thirds or full ceiling height—using narrower vertical strips."}}, {"@type": "Question", "name": "How wide should wainscoting panels be?", "acceptedAnswer": {"@type": "Answer", "text": "Aim for 18 to 26 inches of clear recessed panel width on standard walls. Keep panel width within roughly 20% of panel height so each section looks balanced and architectural."}}, {"@type": "Question", "name": "Can I install shaker wainscoting over existing baseboards?", "acceptedAnswer": {"@type": "Answer", "text": "Only if your existing baseboard is flat and at least as thick (3/4 inch) as your vertical stiles. Curved colonial baseboards usually look awkward under thick vertical stiles unless you swap to flat 1×6 stock or add a flush cap strip."}}, {"@type": "Question", "name": "What paint sheen works best for wainscoting?", "acceptedAnswer": {"@type": "Answer", "text": "Use a durable satin or semi-gloss urethane alkyd trim enamel over high-adhesion primer. It resists chair scuffs and fingerprints far better than flat wall paint."}}]}</script>
 </head>
@@ -51,8 +49,8 @@
       </nav>
       <div style="display:flex;align-items:center;gap:10px;">
         <div class="unit-switch" role="group" aria-label="Measurement Units">
-          <button type="button" class="unit-btn active" data-unit="imperial">IN 1/16&quot;</button>
-          <button type="button" class="unit-btn" data-unit="metric">CM / MM</button>
+          <button type="button" class="unit-btn active" data-unit="imperial" aria-pressed="true" aria-label="Show results in inches and feet">IN 1/16&quot;</button>
+          <button type="button" class="unit-btn" data-unit="metric" aria-pressed="false" aria-label="Show results in metric units (inputs stay in inches and feet)">CM / MM</button>
         </div>
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
       </div>
@@ -75,6 +73,7 @@
     </section>
 
     <section class="workbench" aria-label="Interactive Blueprint Calculator">
+      <noscript><p class="noscript-note">This calculator needs JavaScript to compute results and draw the diagram. The guide, formulas, worked examples and FAQs below are still available without it.</p></noscript>
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">Wainscoting &amp; Chair Rail Setup</h2>
@@ -131,12 +130,12 @@
 
       <div class="card">
         
-        <div class="kpi-grid">
+        <div class="kpi-grid" aria-live="polite">
           
       <div class="kpi-card highlight"><div class="kpi-label">Chair Rail Height</div><div class="kpi-value" id="kpiWainH">—</div><div class="kpi-note" id="kpiWainH_note"></div></div>
       <div class="kpi-card"><div class="kpi-label">Recessed Panel Width</div><div class="kpi-value" id="kpiPanelW">—</div><div class="kpi-note" id="kpiPanelW_note"></div></div>
       <div class="kpi-card"><div class="kpi-label">Stile Cut Height</div><div class="kpi-value" id="kpiPanelH">—</div><div class="kpi-note" id="kpiPanelH_note"></div></div>
-      <div class="kpi-card"><div class="kpi-label">8-ft Trim Boards</div><div class="kpi-value" id="kpiBoards">—</div><div class="kpi-note" id="kpiBoards_note"></div></div>
+      <div class="kpi-card"><div class="kpi-label">Trim Boards (see cut list)</div><div class="kpi-value" id="kpiBoards">—</div><div class="kpi-note" id="kpiBoards_note"></div></div>
         </div>
         <div class="blueprint-stage" id="blueprintStage">
           <svg id="blueprintSvg" class="blueprint-svg" viewBox="0 0 760 420" role="img" aria-label="Wainscoting &amp; Chair Rail Panel Layout Calculator visual diagram"></svg>
@@ -165,7 +164,7 @@
         <div class="cut-table-wrap">
           <table class="data-table">
             <thead>
-              <tr><th>Component</th><th>Quantity / Spec</th><th>Cut / Dimension</th><th>Workshop Notes</th></tr>
+              <tr><th scope="col">Component</th><th scope="col">Quantity / Spec</th><th scope="col">Cut / Dimension</th><th scope="col">Workshop Notes</th></tr>
             </thead>
             <tbody id="cutListBody"></tbody>
           </table>
@@ -179,7 +178,7 @@
     </div>
 
     <article class="guide-section">
-      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Verified Carpentry Formula</span><span>&middot;</span><span>1/16&quot; Imperial &amp; Metric Audited</span><span>&middot;</span><span>Updated <time datetime="2026-12-04">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Planning calculator</span><span>&middot;</span><span>Inputs in inches/feet; optional metric output display</span><span>&middot;</span><span>Updated <time datetime="2026-12-14">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
       
       <h2>Architectural Wainscoting Proportions: The 1/3 Rule vs. 40% Rule</h2>
       <p>The reason historic dining rooms and hallways feel effortlessly balanced is never accidental. Classical joinery avoids cutting a wall straight in half (50/50 makes ceilings feel low and boxy). Instead, carpenters divide the elevation cleanly into <strong>one-third wainscoting below</strong> and two-thirds painted wall or wallpaper above—or step up to 40% (two-fifths) in bathrooms and breakfast nooks where splash protection matters.</p>
@@ -187,7 +186,7 @@
         Classic Chair Rail Height = Ceiling Height &divide; 3<br>
         Number of Vertical Stiles = Panel Count + 1<br>
         Recessed Panel Width = (Wall Width &minus; (Stile Count &times; Stile Width)) &divide; Panel Count<br>
-        Vertical Stile Cut Length = Wainscoting Height &minus; Bottom Base Rail &minus; Upper Rail
+        Vertical Stile Cut Length = Wainscoting Height (top of chair cap) &minus; 1.2&quot; Chair Cap &minus; Bottom Base Rail &minus; Upper Rail
       </div>
       <p>Notice the visual ratio of each recessed box: panels look most authentic when they are <strong>square or slightly wider than tall</strong> (typically a 1:1 to 1.3:1 width-to-height ratio). Too many narrow panels make a wall look busy like a picket fence, while overly wide panels lose the structured shaker frame look.</p>
 
@@ -200,7 +199,7 @@
             <li>Vertical stiles required = 5 + 1 = <strong>6 stiles</strong>.</li>
             <li>Total stile width = 6 &times; 3.5&quot; = <strong>21&quot;</strong>.</li>
             <li>Each recessed panel width = (144&quot; &minus; 21&quot;) &divide; 5 = <strong>24 5/8&quot;</strong>.</li>
-            <li>Stile cut height (at 32&quot; rail) = 32&quot; &minus; 5.5&quot; &minus; 3.5&quot; = <strong>23&quot;</strong>—producing nearly square 24 5/8&quot; × 23&quot; shaker panels.</li>
+            <li>Stile cut height = 32&quot; (top of the chair cap) &minus; 1.2&quot; cap &minus; 5.5&quot; &minus; 3.5&quot; = <strong>21.8&quot;</strong>, so each recessed panel is 24 5/8&quot; × 21.8&quot;.</li>
           </ul>
         </div>
         <div class="example-card">
@@ -208,8 +207,8 @@
           <p>One-third of 108&quot; places the chair rail at exactly <strong>36&quot;</strong>. Using 4 recessed panels and 3.5&quot; stiles (5 stiles total):</p>
           <ul>
             <li>Panel width = (112&quot; &minus; 17.5&quot;) &divide; 4 = <strong>23 5/8&quot;</strong>.</li>
-            <li>Stile cut height = 36&quot; &minus; 5.5&quot; &minus; 3.5&quot; = <strong>27&quot;</strong>.</li>
-            <li>Because all 5 stiles are 27&quot; long, three stiles cut cleanly from a single 8-foot board, needing only two 8-ft boards for every stile on the wall.</li>
+            <li>Stile cut height = 36&quot; (top of the chair cap) &minus; 1.2&quot; cap &minus; 5.5&quot; &minus; 3.5&quot; = <strong>25.8&quot;</strong>.</li>
+            <li>Because all 5 stiles are 25.8&quot; long, three stiles cut cleanly from a single 8-foot board including kerf, needing only two 8-ft boards for the stiles (rails and cap are separate runs in the cut list).</li>
           </ul>
         </div>
       </div>
@@ -217,7 +216,7 @@
       <h2>Ceiling Height to Wainscoting Elevation Reference Table</h2>
       <div class="cut-table-wrap">
         <table class="data-table">
-          <thead><tr><th>Ceiling Height</th><th>Classic 1/3 Height</th><th>Elevated 40% Height</th><th>Ideal Recessed Panel Width</th></tr></thead>
+          <thead><tr><th scope="col">Ceiling Height</th><th scope="col">Classic 1/3 Height</th><th scope="col">Elevated 40% Height</th><th scope="col">Ideal Recessed Panel Width</th></tr></thead>
           <tbody>
             <tr><td><strong>8 ft (96&quot;)</strong></td><td class="mono">32&quot; (standard 32&quot;–36&quot;)</td><td class="mono">38 1/2&quot;</td><td class="mono">18&quot; – 26&quot;</td></tr>
             <tr><td><strong>9 ft (108&quot;)</strong></td><td class="mono">36&quot;</td><td class="mono">43&quot;</td><td class="mono">20&quot; – 28&quot;</td></tr>
@@ -286,7 +285,7 @@
             <img src="/favicon.svg" alt="" width="28" height="28">
             <span>ExactSpacing</span>
           </div>
-          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for US and metric home carpentry, wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
+          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for home carpentry (imperial inputs, optional metric output display), wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
         </div>
         <div class="footer-col">
           <p class="footer-heading">Core Blueprints</p>
@@ -298,7 +297,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <p class="footer-heading">Studio &amp; Policies</p>
+          <p class="footer-heading">Site &amp; Policies</p>
           <ul class="footer-links">
             <li><a href="/about">About &amp; Math Methodology</a></li>
             <li><a href="/contact">Contact &amp; Report an Issue</a></li>
@@ -308,12 +307,12 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 ExactSpacing Studio. Precision DIY Layout Blueprints.</span>
+        <span>&copy; 2026 ExactSpacing. Precision DIY Layout Blueprints.</span>
         <span>Always field-verify wall dimensions and local building codes before cutting lumber.</span>
       </div>
     </div>
   </footer>
-  <script src="/assets/units.js" defer></script>
-  <script src="/assets/tools.js" defer></script>
+  <script src="/assets/units.20261214r1.js" defer></script>
+  <script src="/assets/tools.20261214r1.js" defer></script>
 </body>
 </html>

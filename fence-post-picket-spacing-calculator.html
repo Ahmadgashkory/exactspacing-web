@@ -24,13 +24,11 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#1B4D45">
-  <meta name="google-adsense-account" content="ca-pub-2782656636740515">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/craftsman.css">
-  <!-- Microsoft Clarity: Paste your Clarity project script here on Day 1 launch -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fence Post & Picket Equal-Spacing Blueprint Calculator", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/fence-post-picket-spacing-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Equalize fence post bays along any yard run so you avoid short stub sections. Calculate dog-ear picket spacing, rails, and 50-lb concrete bags.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
+  <link rel="stylesheet" href="/assets/craftsman.20261214r1.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fence Post & Picket Equal-Spacing Blueprint Calculator", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/fence-post-picket-spacing-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Equalize fence post bays along any yard run so you avoid short stub sections. Calculate dog-ear picket spacing, rails, and 50-lb concrete bags.", "datePublished": "2026-12-04", "dateModified": "2026-12-14", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exactspacing.com/"}, {"@type": "ListItem", "position": 2, "name": "Fence Post & Picket Spacing Calculator", "item": "https://exactspacing.com/fence-post-picket-spacing-calculator"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How far apart should wood fence posts be spaced?", "acceptedAnswer": {"@type": "Answer", "text": "Standard residential wood fences space posts at 6 to 8 feet on center. Eight feet maximizes 8-foot lumber rails, while 6-foot spacing adds significant wind resistance for tall 6-ft and 8-ft solid privacy fences."}}, {"@type": "Question", "name": "How deep should I dig fence post holes for a 6-foot privacy fence?", "acceptedAnswer": {"@type": "Answer", "text": "Follow the one-third rule: bury roughly one-third of the total post length—24 to 30 inches deep for a 6-foot fence—or deeper if your local frost line requires 36 to 42 inches."}}, {"@type": "Question", "name": "How many bags of concrete do I need per fence post?", "acceptedAnswer": {"@type": "Answer", "text": "A standard 10-inch diameter hole dug 24 to 30 inches deep around a 4×4 post takes approximately two 50-lb bags (or 1.5 sixty-pound bags) of concrete mix."}}, {"@type": "Question", "name": "Should privacy fence pickets have a gap between them?", "acceptedAnswer": {"@type": "Answer", "text": "If using wet pressure-treated pine, butt pickets tight (0 inch gap) because they will shrink to create a natural 3/16-inch gap as they dry. If using kiln-dried cedar, leave a 1/8-inch to 1/4-inch gap for seasonal humidity expansion."}}, {"@type": "Question", "name": "How do I lay out fence posts on a sloped yard?", "acceptedAnswer": {"@type": "Answer", "text": "Use the same horizontal center-to-center measurements along a level string line (horizontal distance, not ground slope distance) so standard 8-foot rails reach every post cleanly, then either step or rack each section to match the grade."}}]}</script>
 </head>
@@ -51,8 +49,8 @@
       </nav>
       <div style="display:flex;align-items:center;gap:10px;">
         <div class="unit-switch" role="group" aria-label="Measurement Units">
-          <button type="button" class="unit-btn active" data-unit="imperial">IN 1/16&quot;</button>
-          <button type="button" class="unit-btn" data-unit="metric">CM / MM</button>
+          <button type="button" class="unit-btn active" data-unit="imperial" aria-pressed="true" aria-label="Show results in inches and feet">IN 1/16&quot;</button>
+          <button type="button" class="unit-btn" data-unit="metric" aria-pressed="false" aria-label="Show results in metric units (inputs stay in inches and feet)">CM / MM</button>
         </div>
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
       </div>
@@ -75,6 +73,7 @@
     </section>
 
     <section class="workbench" aria-label="Interactive Blueprint Calculator">
+      <noscript><p class="noscript-note">This calculator needs JavaScript to compute results and draw the diagram. The guide, formulas, worked examples and FAQs below are still available without it.</p></noscript>
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">Fence Run &amp; Lumber Specs</h2>
@@ -133,7 +132,7 @@
 
       <div class="card">
         
-        <div class="kpi-grid">
+        <div class="kpi-grid" aria-live="polite">
           
       <div class="kpi-card highlight"><div class="kpi-label">Total Posts</div><div class="kpi-value" id="kpiPosts">—</div><div class="kpi-note" id="kpiPosts_note"></div></div>
       <div class="kpi-card"><div class="kpi-label">Equal Post Span</div><div class="kpi-value" id="kpiSpan">—</div><div class="kpi-note" id="kpiSpan_note"></div></div>
@@ -167,7 +166,7 @@
         <div class="cut-table-wrap">
           <table class="data-table">
             <thead>
-              <tr><th>Component</th><th>Quantity / Spec</th><th>Cut / Dimension</th><th>Workshop Notes</th></tr>
+              <tr><th scope="col">Component</th><th scope="col">Quantity / Spec</th><th scope="col">Cut / Dimension</th><th scope="col">Workshop Notes</th></tr>
             </thead>
             <tbody id="cutListBody"></tbody>
           </table>
@@ -181,7 +180,7 @@
     </div>
 
     <article class="guide-section">
-      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Verified Carpentry Formula</span><span>&middot;</span><span>1/16&quot; Imperial &amp; Metric Audited</span><span>&middot;</span><span>Updated <time datetime="2026-12-04">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Planning calculator</span><span>&middot;</span><span>Inputs in inches/feet; optional metric output display</span><span>&middot;</span><span>Updated <time datetime="2026-12-14">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
       
       <h2>Why Equalizing Fence Post Spans Beats Blindly Marking Every 8 Feet</h2>
       <p>Standard pressure-treated horizontal rails come in 8-foot (96&quot;) lengths, which tempts DIY builders to drop a post hole every 8 feet until they hit the back corner. On a 51-foot property line, that approach leaves six 8-foot sections and one awkward 3-foot stub bay at the end. By dividing your total run into <strong>equalized bays</strong> at or slightly under 8 feet, every single section looks uniform from the street—and every rail still cuts cleanly from standard 8-foot 2×4 lumber.</p>
@@ -189,7 +188,7 @@
         Equal Bays (Sections) = Ceiling( Total Fence Run &divide; Max Post Span )<br>
         Total Posts = Equal Bays + 1<br>
         Exact Center-to-Center Post Span = Total Fence Run &divide; Equal Bays<br>
-        Picket Count = Ceiling( (Run in Inches + Picket Gap) &divide; (Picket Width + Picket Gap) )
+        Picket Count = nearest whole count that fits; Fitted Gap = (Run &minus; Count &times; Picket Width) &divide; (Count &minus; 1), so count and gaps fill the run exactly. At a 0&quot; gap the final picket may be ripped, and its width is stated
       </div>
       <p>Notice the rail count automatically adjusts with fence height: 4-foot picket fences need <strong>2 horizontal 2×4 rails</strong> per section, whereas 6-foot and 8-foot privacy fences require <strong>3 rails</strong> (top, middle, and bottom) to stop cedar and pine pickets from cupping or warping in summer sun.</p>
 
@@ -201,8 +200,8 @@
           <ul>
             <li>Equal bays = Ceiling(60 &divide; 8) = <strong>8 equal bays</strong>.</li>
             <li>Exact center-to-center span = 60 ft &divide; 8 = <strong>7&apos; 6&quot; (90&quot;)</strong>—leaving 6&quot; of trim off each 8-ft 2×4 rail.</li>
-            <li>Posts = 8 + 1 = <strong>9 posts</strong> (8-ft tall 4×4s set 24&quot; deep in concrete = <strong>18 fifty-pound bags</strong>).</li>
-            <li>Horizontal rails = 8 bays &times; 3 rails = <strong>24 rails</strong>; pickets = Ceiling(720.25 &divide; 5.75) = <strong>126 net pickets</strong> (order 133 with 5% spare).</li>
+            <li>Posts = 8 + 1 = <strong>9 posts</strong> (8-ft 4×4 stock assumed set 24&quot; deep, 2 bags per post = <strong>18 fifty-pound bags</strong>; go deeper and longer where local frost depth requires it).</li>
+            <li>Horizontal rails = 8 bays &times; 3 rails = <strong>24 rails</strong>. 126 pickets at a true 1/4&quot; gap would need 724.25&quot;, more than the 720&quot; run, so the count that fits is <strong>125 net pickets at a 0.262&quot; fitted gap</strong> (order 132 with 5% spare). A continuous run is assumed; gates and corners are not deducted.</li>
           </ul>
         </div>
         <div class="example-card">
@@ -211,19 +210,21 @@
           <ul>
             <li>Equal bays = Ceiling(42 &divide; 6) = <strong>7 equal bays</strong> at exactly <strong>6&apos; 0&quot; (72&quot;)</strong> center-to-center.</li>
             <li>Posts = <strong>8 posts</strong>; rails = 7 &times; 2 = <strong>14 rails</strong>.</li>
-            <li>Pickets = Ceiling((504 + 1.5) &divide; 5.0) = <strong>102 net pickets</strong> (order 108 boards).</li>
+            <li>Pickets that fit 504&quot; exactly = <strong>101 net pickets at a 1.505&quot; fitted gap</strong> (order 107 with 5% spare).</li>
           </ul>
         </div>
       </div>
 
-      <h2>Fence Height, Post Depth &amp; Concrete Reference Table</h2>
+      <h2>Fence Height, Post Depth &amp; Concrete Assumptions Used by This Calculator</h2>
+      <p>These are the planning assumptions behind the numbers above, for a 4×4 in a 10-inch hole. A 6×6 is assumed to go in a 12-inch hole at one extra 50-lb bag per post. They are not a substitute for local frost depth, soil, wind, permit or bag-yield requirements: if your frost depth is deeper than the burial assumed here, dig deeper, buy longer posts and allow more concrete.</p>
       <div class="cut-table-wrap">
         <table class="data-table">
-          <thead><tr><th>Fence Height</th><th>Post Length Needed</th><th>Hole Depth (Rule of 1/3)</th><th>Rails / Bay</th><th>50-lb Concrete / Post</th></tr></thead>
+          <thead><tr><th scope="col">Fence Height</th><th scope="col">Post Length Needed</th><th scope="col">Hole Depth (Rule of 1/3)</th><th scope="col">Rails / Bay</th><th scope="col">50-lb Concrete / Post</th></tr></thead>
           <tbody>
-            <tr><td><strong>4 ft (48&quot;)</strong></td><td class="mono">6 ft 4×4</td><td class="mono">24&quot; deep</td><td class="mono">2 rails</td><td class="mono">1.5 – 2 bags</td></tr>
-            <tr><td><strong>6 ft (72&quot;)</strong></td><td class="mono">8 ft 4×4 (or 9 ft)</td><td class="mono">24&quot; – 30&quot; deep</td><td class="mono">3 rails</td><td class="mono">2 bags</td></tr>
-            <tr><td><strong>8 ft (96&quot;)</strong></td><td class="mono">10 ft – 12 ft (6×6 corners)</td><td class="mono">36&quot; – 42&quot; deep</td><td class="mono">3 – 4 rails</td><td class="mono">3 bags</td></tr>
+            <tr><td><strong>4 ft (48&quot;)</strong></td><td class="mono">6 ft stock</td><td class="mono">24&quot; assumed</td><td class="mono">2 rails</td><td class="mono">2 bags</td></tr>
+            <tr><td><strong>5 ft (60&quot;)</strong></td><td class="mono">8 ft stock, trimmed</td><td class="mono">24&quot; assumed</td><td class="mono">3 rails</td><td class="mono">2 bags</td></tr>
+            <tr><td><strong>6 ft (72&quot;)</strong></td><td class="mono">8 ft stock</td><td class="mono">24&quot; assumed</td><td class="mono">3 rails</td><td class="mono">2 bags</td></tr>
+            <tr><td><strong>8 ft (96&quot;)</strong></td><td class="mono">12 ft stock, trimmed</td><td class="mono">36&quot; assumed</td><td class="mono">3 rails assumed</td><td class="mono">3 bags</td></tr>
           </tbody>
         </table>
       </div>
@@ -255,7 +256,7 @@
         <div>
           <div class="tool-card-tag">Outdoor Yard</div>
           <h3>Deck Joist & Board Layout Blueprint</h3>
-          <p>Generate 12", 16", or 24" on-center ledger tape marks, hanger counts, and final decking board rip checks.</p>
+          <p>Generate 12", 16", or 24" joist left-edge layout marks and final decking board rip checks. Layout only, not a structural design.</p>
         </div>
         <span class="tool-card-cta">Open Blueprint Tool &rarr;</span>
       </a>
@@ -287,7 +288,7 @@
             <img src="/favicon.svg" alt="" width="28" height="28">
             <span>ExactSpacing</span>
           </div>
-          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for US and metric home carpentry, wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
+          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for home carpentry (imperial inputs, optional metric output display), wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
         </div>
         <div class="footer-col">
           <p class="footer-heading">Core Blueprints</p>
@@ -299,7 +300,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <p class="footer-heading">Studio &amp; Policies</p>
+          <p class="footer-heading">Site &amp; Policies</p>
           <ul class="footer-links">
             <li><a href="/about">About &amp; Math Methodology</a></li>
             <li><a href="/contact">Contact &amp; Report an Issue</a></li>
@@ -309,12 +310,12 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 ExactSpacing Studio. Precision DIY Layout Blueprints.</span>
+        <span>&copy; 2026 ExactSpacing. Precision DIY Layout Blueprints.</span>
         <span>Always field-verify wall dimensions and local building codes before cutting lumber.</span>
       </div>
     </div>
   </footer>
-  <script src="/assets/units.js" defer></script>
-  <script src="/assets/tools.js" defer></script>
+  <script src="/assets/units.20261214r1.js" defer></script>
+  <script src="/assets/tools.20261214r1.js" defer></script>
 </body>
 </html>

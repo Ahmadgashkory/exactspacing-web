@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About ExactSpacing — Carpentry Math &amp; Precision Standards</title>
-  <meta name="description" content="How ExactSpacing computes 1/16-inch US fractions, dressed lumber widths, TCNA tile offsets, and IRC framing references for free browser blueprints.">
+  <meta name="description" content="How ExactSpacing computes 1/16-inch US fractions, dressed lumber widths, tile offsets and layout arithmetic for free browser blueprints.">
   <link rel="canonical" href="https://exactspacing.com/about">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ExactSpacing">
   <meta property="og:title" content="About ExactSpacing — Carpentry Math &amp; Precision Standards">
-  <meta property="og:description" content="How ExactSpacing computes 1/16-inch US fractions, dressed lumber widths, TCNA tile offsets, and IRC framing references for free browser blueprints.">
+  <meta property="og:description" content="How ExactSpacing computes 1/16-inch US fractions, dressed lumber widths, tile offsets and layout arithmetic for free browser blueprints.">
   <meta property="og:url" content="https://exactspacing.com/about">
   <meta property="og:image" content="https://exactspacing.com/og-image.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -19,11 +19,10 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#1B4D45">
-  <meta name="google-adsense-account" content="ca-pub-2782656636740515">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/craftsman.css">
+  <link rel="stylesheet" href="/assets/craftsman.20261214r1.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exactspacing.com/"}, {"@type": "ListItem", "position": 2, "name": "About ExactSpacing & Our Calculation Standards", "item": "https://exactspacing.com/about"}]}</script>
 </head>
 <body>
@@ -43,8 +42,8 @@
       </nav>
       <div style="display:flex;align-items:center;gap:10px;">
         <div class="unit-switch" role="group" aria-label="Measurement Units">
-          <button type="button" class="unit-btn active" data-unit="imperial">IN 1/16&quot;</button>
-          <button type="button" class="unit-btn" data-unit="metric">CM / MM</button>
+          <button type="button" class="unit-btn active" data-unit="imperial" aria-pressed="true" aria-label="Show results in inches and feet">IN 1/16&quot;</button>
+          <button type="button" class="unit-btn" data-unit="metric" aria-pressed="false" aria-label="Show results in metric units (inputs stay in inches and feet)">CM / MM</button>
         </div>
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
       </div>
@@ -54,29 +53,32 @@
   <main class="container" style="max-width:920px;">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>About ExactSpacing &amp; Our Calculation Standards</span></nav>
     <section class="hero-block">
-      <span class="hero-badge">Studio &amp; Engineering Methodology</span>
+      <span class="hero-badge">Methodology &amp; Limitations</span>
       <h1 class="hero-title">About ExactSpacing &amp; Our Calculation Standards</h1>
-      <p class="hero-sub">Why we built a visual SVG drafting studio for everyday homeowners, woodworkers, and remodelers—and the exact mathematical standards behind every blueprint.</p>
+      <p class="hero-sub">What this independent calculator site does, how its spacing maths works, and where its limits are.</p>
     </section>
     <article class="guide-section">
-      
-      <h2>Why ExactSpacing Exists</h2>
-      <p>Most online home-improvement calculators hand you a bare decimal like <code>14.375 inches</code> and leave you standing in front of an empty wall wondering whether a vertical batten is about to collide with your light switch or leave a 1-inch tile sliver in the shower corner. ExactSpacing was built to close that gap by turning raw carpentry formulas into <strong>live, exact-scale SVG workshop blueprints</strong> that run 100% inside your browser—with zero sign-up walls, zero paywalls, and instant switching between US Imperial fractions (<code>1/16&quot;</code>) and Metric (<code>cm / mm</code>).</p>
-
-      <h2>Our Mathematical &amp; Rounding Methodology</h2>
+      <h2>What ExactSpacing Is</h2>
+      <p>ExactSpacing is an independent collection of spacing calculators for DIY and home-improvement projects. Each tool solves one recurring problem: dividing a wall, floor, or run into evenly spaced pieces — battens, slats, tiles, boards, or posts — so the layout looks balanced instead of ending in an awkward sliver. No account is required, and calculations run in your browser.</p>
+      <h2>How the Calculators Work</h2>
+      <ol>
+        <li><strong>You enter the real measurements</strong> — the total length or area, the width of each piece (batten, tile, board), and, where relevant, the joint or gap size. Inputs are in inches and feet.</li>
+        <li><strong>The tool subtracts the space the pieces themselves occupy</strong>, then divides the remaining space into equal gaps. Equal gaps are what make a layout look intentional, and they avoid a narrow leftover piece at one end.</li>
+        <li><strong>Where a layout is centred</strong>, the leftover is split between both ends, so the two edge pieces match as closely as the chosen layout allows.</li>
+        <li><strong>Results are rounded for display</strong> to practical fractions you can mark with a tape measure, rather than long decimals. Rounded marks can differ slightly from the unrounded arithmetic, so mark from one fixed datum where a tool gives cumulative marks instead of repeatedly stepping off a rounded gap.</li>
+      </ol>
+      <p>Defaults may use common North American dressed-lumber sizes (for example, a nominal 1×4 is usually 3.5&quot; wide), but actual material varies. Measure your own boards, tiles and panels and enter those sizes where the tool allows it.</p>
+      <h2>Units and Diagrams — Honest Limits</h2>
       <ul>
-        <li><strong>Continuous Tape-Measure Reference:</strong> Every spacing tool calculates board centerlines and edge marks continuously from a single zero datum (the left wall or ledger corner) rather than rounding an individual gap and multiplying it. This mirrors real finish carpentry practice and prevents cumulative rounding drift across long walls.</li>
-        <li><strong>Exact 1/16-Inch Fraction Conversion:</strong> Internal calculations run at full IEEE 754 floating-point precision and round only at the display layer to the nearest 1/16th inch (reduced cleanly to halves, quarters, and eighths via greatest common divisor).</li>
-        <li><strong>Actual Dressed Lumber Standards:</strong> All trim, fencing, and deck calculators default to true North American dressed lumber dimensions (for example, 1×3 = 2.5&quot; actual, 1×4 = 3.5&quot; actual, 2×4 = 1.5&quot; × 3.5&quot;, 5/4×6 decking = 5.5&quot; actual) while allowing manual overrides for custom millwork or metric timber.</li>
-        <li><strong>Industry Reference Benchmarks:</strong> Tile offset guidance reflects Tile Council of North America (TCNA) lippage prevention standards (max 33% offset on tiles exceeding 15 inches), TV viewing ratios reflect 4K ergonomic standards, and deck/fence references note International Residential Code (IRC) conventions while emphasizing local code verification.</li>
+        <li><strong>Metric is an output display, not metric input.</strong> Inputs and input labels stay in inches/feet; the toggle converts how many results are shown. Cut lists and some notes may still use imperial terms.</li>
+        <li><strong>Diagrams are proportional, not exact physical scale.</strong> An SVG is scaled to fit your screen or printed page, so never measure lengths off the diagram itself — use the printed numbers.</li>
+        <li><strong>Material counts are estimates.</strong> Waste, defects, kerf, stock lengths, cuts around obstacles and your own layout choices can change what you need to buy.</li>
+        <li><strong>These are planning aids, not professional or structural advice.</strong> They do not check building codes, structural loads, spans, fasteners, frost depth, permits or manufacturer requirements. Where a guide mentions a code or industry reference, the current source, your local requirements and the manufacturer&apos;s instructions take priority.</li>
       </ul>
-
-      <h2>Zero-Account Privacy by Design</h2>
-      <p>Your room dimensions, window layouts, and printable cut lists never leave your device. Every calculation and SVG blueprint renders client-side in JavaScript so mobile users can run live adjustments right in the lumber aisle even on weak cellular signals.</p>
-
-      <h2>Editorial Review &amp; Continuous Improvement</h2>
-      <p>Every calculator formula and worked example on ExactSpacing is audited against hand-verified carpentry scenarios before publication. If you spot a regional lumber dimension we should add or an edge-case layout you want supported, reach out anytime via our <a href="/contact">Contact &amp; Issue Report page</a>.</p>
-    
+      <h2>Please Double-Check Before You Cut</h2>
+      <p>Walls are rarely perfectly square and materials vary in actual size. Measure your actual space and materials, mark the layout out, and do a dry run before cutting or fixing anything permanently. If a result looks wrong, re-check the measurements you entered — most errors come from measuring in one unit and entering in another.</p>
+      <h2>Corrections</h2>
+      <p>Calculators can have bugs and edge cases. If a result looks wrong, please report the tool and the exact inputs through the <a href="/contact">Contact page</a> so it can be reproduced and corrected. There is no guaranteed response time.</p>
     </article>
   </main>
 
@@ -85,7 +87,7 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand"><img src="/favicon.svg" alt="" width="28" height="28"><span>ExactSpacing</span></div>
-          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for US and metric home carpentry, wall trim, tile centering, and backyard layouts.</p>
+          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for home carpentry (imperial inputs, optional metric output display), wall trim, tile centering, and backyard layouts.</p>
         </div>
         <div class="footer-col">
           <p class="footer-heading">Core Blueprints</p>
@@ -97,7 +99,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <p class="footer-heading">Studio &amp; Policies</p>
+          <p class="footer-heading">Site &amp; Policies</p>
           <ul class="footer-links">
             <li><a href="/about">About &amp; Math Methodology</a></li>
             <li><a href="/contact">Contact &amp; Report an Issue</a></li>
@@ -107,11 +109,11 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 ExactSpacing Studio. Precision DIY Layout Blueprints.</span>
+        <span>&copy; 2026 ExactSpacing. Precision DIY Layout Blueprints.</span>
         <span>Always field-verify wall dimensions and local building codes before cutting lumber.</span>
       </div>
     </div>
   </footer>
-  <script src="/assets/units.js" defer></script>
+  <script src="/assets/units.20261214r1.js" defer></script>
 </body>
 </html>

@@ -24,13 +24,11 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#1B4D45">
-  <meta name="google-adsense-account" content="ca-pub-2782656636740515">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/craftsman.css">
-  <!-- Microsoft Clarity: Paste your Clarity project script here on Day 1 launch -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Picture Frame & Box Molding Wall Layout Calculator", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/picture-frame-molding-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Design 1-tier or 2-tier picture frame molding walls with uniform margins, live SVG wall elevation, and exact 45-degree outside miter cut lists.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
+  <link rel="stylesheet" href="/assets/craftsman.20261214r1.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Picture Frame & Box Molding Wall Layout Calculator", "applicationCategory": "DesignApplication", "operatingSystem": "Web Browser", "url": "https://exactspacing.com/picture-frame-molding-calculator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Design 1-tier or 2-tier picture frame molding walls with uniform margins, live SVG wall elevation, and exact 45-degree outside miter cut lists.", "datePublished": "2026-12-04", "dateModified": "2026-12-14", "inLanguage": "en-US", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ExactSpacing", "url": "https://exactspacing.com/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exactspacing.com/"}, {"@type": "ListItem", "position": 2, "name": "Picture Frame Molding Calculator", "item": "https://exactspacing.com/picture-frame-molding-calculator"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the standard spacing between picture frame molding boxes?", "acceptedAnswer": {"@type": "Answer", "text": "The standard margin between boxes, from the corners, and above the baseboard is 3.5 to 5 inches. Four inches is the most popular universal margin for 8-foot and 9-foot ceilings."}}, {"@type": "Question", "name": "How high should the chair rail be for two-tier picture frame molding?", "acceptedAnswer": {"@type": "Answer", "text": "Follow the classic one-third rule: divide your ceiling height by 3. That puts a chair rail at 32 to 36 inches on an 8-foot wall, and 36 to 40 inches on a 9-foot wall."}}, {"@type": "Question", "name": "What width molding looks best for picture frame accent walls?", "acceptedAnswer": {"@type": "Answer", "text": "For standard 8-foot ceilings, 1-1/8 inch to 1-5/8 inch panel molding looks crisp and tailored. Reserve 2-inch or wider profiles for 10-foot+ ceilings or formal dining rooms."}}, {"@type": "Question", "name": "Should picture frame molding boxes all be the exact same width?", "acceptedAnswer": {"@type": "Answer", "text": "On an unobstructed wall, identical box widths look sharpest. If a doorway or large window breaks up the wall, keep the margin identical everywhere and vary only the box width above or beside the opening."}}, {"@type": "Question", "name": "Do I measure picture frame molding from the inside or outside edge?", "acceptedAnswer": {"@type": "Answer", "text": "Always measure and cut from the outside (long point) of the 45-degree miter. Outside measurements match your pencil rectangle on the wall and stay accurate regardless of molding profile width."}}]}</script>
 </head>
@@ -51,8 +49,8 @@
       </nav>
       <div style="display:flex;align-items:center;gap:10px;">
         <div class="unit-switch" role="group" aria-label="Measurement Units">
-          <button type="button" class="unit-btn active" data-unit="imperial">IN 1/16&quot;</button>
-          <button type="button" class="unit-btn" data-unit="metric">CM / MM</button>
+          <button type="button" class="unit-btn active" data-unit="imperial" aria-pressed="true" aria-label="Show results in inches and feet">IN 1/16&quot;</button>
+          <button type="button" class="unit-btn" data-unit="metric" aria-pressed="false" aria-label="Show results in metric units (inputs stay in inches and feet)">CM / MM</button>
         </div>
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
       </div>
@@ -75,6 +73,7 @@
     </section>
 
     <section class="workbench" aria-label="Interactive Blueprint Calculator">
+      <noscript><p class="noscript-note">This calculator needs JavaScript to compute results and draw the diagram. The guide, formulas, worked examples and FAQs below are still available without it.</p></noscript>
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">Wall &amp; Box Molding Parameters</h2>
@@ -108,7 +107,7 @@
           <input type="number" id="fmMargin" min="2" max="10" step="0.25" value="4">
         </div>
         <div>
-          <label class="ctrl-label" for="fmChairH">Chair Rail Height (in)</label>
+          <label class="ctrl-label" for="fmChairH">Chair Rail Height &mdash; bottom of 2&quot; rail (in)</label>
           <input type="number" id="fmChairH" min="24" max="48" step="1" value="36">
         </div>
       </div>
@@ -126,12 +125,12 @@
 
       <div class="card">
         
-        <div class="kpi-grid">
+        <div class="kpi-grid" aria-live="polite">
           
       <div class="kpi-card highlight"><div class="kpi-label">Box Outside Width</div><div class="kpi-value" id="kpiBoxW">—</div><div class="kpi-note" id="kpiBoxW_note"></div></div>
       <div class="kpi-card"><div class="kpi-label">Upper Box Height</div><div class="kpi-value" id="kpiUpperH">—</div><div class="kpi-note" id="kpiUpperH_note"></div></div>
       <div class="kpi-card"><div class="kpi-label">Total Wall Frames</div><div class="kpi-value" id="kpiTotalBoxes">—</div><div class="kpi-note" id="kpiTotalBoxes_note"></div></div>
-      <div class="kpi-card"><div class="kpi-label">8-ft Molding Sticks</div><div class="kpi-value" id="kpiSticks">—</div><div class="kpi-note" id="kpiSticks_note"></div></div>
+      <div class="kpi-card"><div class="kpi-label">Molding Sticks (stock varies)</div><div class="kpi-value" id="kpiSticks">—</div><div class="kpi-note" id="kpiSticks_note"></div></div>
         </div>
         <div class="blueprint-stage" id="blueprintStage">
           <svg id="blueprintSvg" class="blueprint-svg" viewBox="0 0 760 430" role="img" aria-label="Picture Frame &amp; Box Molding Wall Layout Calculator visual diagram"></svg>
@@ -160,7 +159,7 @@
         <div class="cut-table-wrap">
           <table class="data-table">
             <thead>
-              <tr><th>Component</th><th>Quantity / Spec</th><th>Cut / Dimension</th><th>Workshop Notes</th></tr>
+              <tr><th scope="col">Component</th><th scope="col">Quantity / Spec</th><th scope="col">Cut / Dimension</th><th scope="col">Workshop Notes</th></tr>
             </thead>
             <tbody id="cutListBody"></tbody>
           </table>
@@ -174,7 +173,7 @@
     </div>
 
     <article class="guide-section">
-      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Verified Carpentry Formula</span><span>&middot;</span><span>1/16&quot; Imperial &amp; Metric Audited</span><span>&middot;</span><span>Updated <time datetime="2026-12-04">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-soft);padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed var(--border);"><span>Planning calculator</span><span>&middot;</span><span>Inputs in inches/feet; optional metric output display</span><span>&middot;</span><span>Updated <time datetime="2026-12-14">Dec 2026</time></span><span>&middot;</span><a href="/about" style="text-decoration:underline;">Methodology</a></div>
       
       <h2>The Secret to Architectural Picture Frame Molding: Locked Stile Margins</h2>
       <p>What separates high-end European millwork from an amateur DIY wall is one simple geometric rule: <strong>every negative space (stile and rail margin) around every box must be identical.</strong> Whether the margin is 3.5 inches, 4 inches, or 5 inches, keeping that spacing consistent between the corners, between adjacent columns, above the baseboard, and below the crown creates instant architectural harmony.</p>
@@ -189,7 +188,7 @@
       <div class="examples-grid">
         <div class="example-card">
           <h3>Example 1: 11-Foot Dining Room Wall (132&quot; × 96&quot;, Two-Tier)</h3>
-          <p>With 3 columns, a 4&quot; uniform margin, 5.5&quot; baseboard, 3.5&quot; crown, and a 2&quot; chair rail starting at 36&quot; from the floor:</p>
+          <p>With 3 columns, a 4&quot; uniform margin, 5.5&quot; baseboard, 3.5&quot; crown, and a 2&quot; chair rail whose bottom is at 36&quot; from the floor (top edge 38&quot;; the chair-rail input is always the bottom of the 2&quot; rail):</p>
           <ul>
             <li>Total margin space = (3 + 1) &times; 4&quot; = <strong>16&quot;</strong>.</li>
             <li>Box outside width = (132&quot; &minus; 16&quot;) &divide; 3 = <strong>38 11/16&quot;</strong>.</li>
@@ -200,7 +199,7 @@
         </div>
         <div class="example-card">
           <h3>Example 2: 9-Foot Bedroom Single-Tier Accent Wall (108&quot; × 96&quot;)</h3>
-          <p>For a clean modern bedroom without a chair rail, select 1-Tier layout with 3 tall vertical columns and a 4.5&quot; margin:</p>
+          <p>For a clean modern bedroom without a chair rail, select 1-Tier layout with 3 tall vertical columns, a 4.5&quot; margin, 5.5&quot; base and crown set to 0&quot; (the chair-rail input is not used in 1-Tier mode):</p>
           <ul>
             <li>Box width = (108&quot; &minus; 4 &times; 4.5&quot;) &divide; 3 = <strong>30&quot;</strong> exact.</li>
             <li>Box height (with 5.5&quot; base and 0&quot; crown) = 96&quot; &minus; 5.5&quot; &minus; 9&quot; = <strong>81 1/2&quot;</strong>.</li>
@@ -212,7 +211,7 @@
       <h2>Recommended Box Proportions &amp; Margin Guidelines</h2>
       <div class="cut-table-wrap">
         <table class="data-table">
-          <thead><tr><th>Wall Width</th><th>Suggested Columns</th><th>Ideal Margin</th><th>Recommended Molding Width</th></tr></thead>
+          <thead><tr><th scope="col">Wall Width</th><th scope="col">Suggested Columns</th><th scope="col">Ideal Margin</th><th scope="col">Recommended Molding Width</th></tr></thead>
           <tbody>
             <tr><td><strong>6 ft – 8 ft (72&quot;–96&quot;)</strong></td><td class="mono">2 to 3 columns</td><td class="mono">3.5&quot; – 4&quot;</td><td>1 1/8&quot; to 1 3/8&quot; panel mold</td></tr>
             <tr><td><strong>9 ft – 12 ft (108&quot;–144&quot;)</strong></td><td class="mono">3 to 4 columns</td><td class="mono">4&quot; – 4.5&quot;</td><td>1 3/8&quot; to 1 5/8&quot; panel mold</td></tr>
@@ -225,7 +224,7 @@
       <h2>Miter Saw &amp; Installation Tips for Seamless Corners</h2>
       <ul>
         <li><strong>Pre-assemble frames flat on the floor with CA glue:</strong> Dry-fit and glue each four-sided frame together on a flat workbench using cyanoacrylate wood glue and activator before lifting it to the wall. Pre-glued miters stay permanently closed and never open up on uneven drywall.</li>
-        <li><strong>Use a 15% waste factor for miter cuts:</strong> Every 45-degree miter angle consumes extra linear inches at the end of a stick, and long rails rarely divide evenly into 8-foot lengths. Ordering 15% overage prevents a frustrating mid-project lumber run.</li>
+        <li><strong>Add a spare stick for miter mistakes:</strong> The calculator already packs every piece into stock including saw kerf, so no percentage waste is added on top &mdash; but one extra stick covers a miscut miter or a damaged profile without a mid-project lumber run.</li>
         <li><strong>Cut a dedicated wooden margin spacer block:</strong> Rip a scrap piece of 1×6 to your exact chosen margin (for instance, 4.0&quot;) so you can rest your laser line and bottom frames directly on top of the baseboard without measuring repeatedly.</li>
         <li><strong>Watch your light switches and sconces:</strong> Aim to center wall sconces inside the upper boxes rather than letting molding clip a switch plate. If a box gets close to a switch, nudging the margin by 1/2&quot; often clears the obstruction gracefully.</li>
       </ul>
@@ -281,7 +280,7 @@
             <img src="/favicon.svg" alt="" width="28" height="28">
             <span>ExactSpacing</span>
           </div>
-          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for US and metric home carpentry, wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
+          <p style="margin:0;font-size:0.9rem;max-width:360px;color:#B5AEA2;">Browser-based visual blueprint calculators for home carpentry (imperial inputs, optional metric output display), wall trim, tile centering, and backyard layouts. All calculations run locally in your browser with zero login.</p>
         </div>
         <div class="footer-col">
           <p class="footer-heading">Core Blueprints</p>
@@ -293,7 +292,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <p class="footer-heading">Studio &amp; Policies</p>
+          <p class="footer-heading">Site &amp; Policies</p>
           <ul class="footer-links">
             <li><a href="/about">About &amp; Math Methodology</a></li>
             <li><a href="/contact">Contact &amp; Report an Issue</a></li>
@@ -303,12 +302,12 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 ExactSpacing Studio. Precision DIY Layout Blueprints.</span>
+        <span>&copy; 2026 ExactSpacing. Precision DIY Layout Blueprints.</span>
         <span>Always field-verify wall dimensions and local building codes before cutting lumber.</span>
       </div>
     </div>
   </footer>
-  <script src="/assets/units.js" defer></script>
-  <script src="/assets/tools.js" defer></script>
+  <script src="/assets/units.20261214r1.js" defer></script>
+  <script src="/assets/tools.20261214r1.js" defer></script>
 </body>
 </html>
